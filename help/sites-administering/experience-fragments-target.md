@@ -46,7 +46,7 @@ AEM エクスペリエンスフラグメントは、Adobe Target のデフォル
 
 >[!NOTE]
 >
->Adobe Target のワークスペースは、Adobe Target 自体には存在しません。 これらのワークスペースは、Adobe IMS（Identity Management System）で定義および管理され、Adobe Developer Console からの統合を使用するソリューション全体で使用するために選択されます。
+>Adobe Target のワークスペースは、Adobe Target 自体には存在しません。 これらのワークスペースは、Adobe IMS（ID 管理システム）で定義および管理され、Adobe Developer Console からの統合を使用するソリューション全体で使用するために選択されます。
 
 >[!NOTE]
 >
