@@ -183,7 +183,7 @@ SPA エディターを使用すると、SPA で AEM のコンテンツを使用�
 
 #### 管理者 {#administrator}
 
-管理者は、システムの基本セットアップと設定を担当します。 例えば、管理者は、Identity Management System（IMS）と呼ばれるアドビのユーザー管理システム内に組織をセットアップします。 管理者は、アドビにより IMS 内に組織が作成された後、最初にアドビから招待メールを受け取るユーザーです。 管理者は、IMS にログインして、他のペルソナのユーザーを追加できます。
+管理者は、システムの基本セットアップと設定を担当します。 例えば、管理者は、ID 管理システム（IMS）と呼ばれるアドビのユーザー管理システム内に組織をセットアップします。 管理者は、アドビにより IMS 内に組織が作成された後、最初にアドビから招待メールを受け取るユーザーです。 管理者は、IMS にログインして、他のペルソナのユーザーを追加できます。
 
 管理者がユーザーを設定すると、AEM ヘッドレスを使用してエクスペリエンスアプリケーションを配信する際の寄稿者としての作業を行うためにすべての AEM リソースにアクセスする権限が、そのユーザーに付与されます。
 
@@ -217,7 +217,7 @@ SPA エディターを使用すると、SPA で AEM のコンテンツを使用�
 * [翻訳](#translation) - AEM は、ロケール固有のフォルダー内にコンテンツのコピーを保持することで、コンテンツの翻訳を管理します。
 * 組織 - フォルダーは、翻訳のニーズをサポートするために必要なコンテンツ階層を定義し、コンテンツフラグメントを論理的に管理するために使用されます。
 
-AEM では、柔軟なコンテンツ構造を実現でき、階層は任意に拡大できます。 ただし、フォルダー構造の変更は、[&#x200B; コンテンツパスに依存している既存のクエリに意図しない結果をもたらす可能性があることを認識することが重要です。](#developer) したがって、事前に明確に設定された階層は、コンテンツ作成者にとって役立ちます。
+AEM では、柔軟なコンテンツ構造を実現でき、階層は任意に拡大できます。 ただし、フォルダー構造の変更は、[ コンテンツパスに依存している既存のクエリに意図しない結果をもたらす可能性があることを認識することが重要です。](#developer) したがって、事前に明確に設定された階層は、コンテンツ作成者にとって役立ちます。
 
 フォルダーは、（コンテンツフラグメントモデルに基づいて）特定のタイプのコンテンツのみを許可するように制限することもできます。 階層内のすべてのフォルダーに対して、どのモデルを許可するか明示的に指定することをお勧めします。 許可するコンテンツをフォルダーに指定することで、次のことができます。
 
@@ -251,7 +251,7 @@ AEM ページの命名規則に関する追加のドキュメントについて�
 
 #### デベロッパー {#developer}
 
-デベロッパーは、AEM でヘッドレスに作成されたコンテンツを、そのコンテンツの利用者と結び付ける責任を負います。これは、多くの場合、単一ページアプリケーション（SPA）、プログレッシブ Web アプリ（PWA）、Web ショップ、AEM 外部のその他のサービスです。
+デベロッパーは、AEM でヘッドレスに作成されたコンテンツを、そのコンテンツのコンシューマーと結び付ける責任を負います。これは、多くの場合、単一ページアプリケーション（SPA）、プログレッシブ Web アプリ（PWA）、Web ショップ、AEM 外部のその他のサービスです。
 
 GraphQL は、AEM とヘッドレスコンテンツのコンシューマーの「接着剤」として機能します。 GraphQL は、必要なコンテンツを AEM に問い合わせる言語です。
 
@@ -311,7 +311,7 @@ AEM を使用した[一般的なヘッドレス実装](#level-1)の場合、デ�
 * [AEM ヘッドレス翻訳ジャーニー](/help/journey-headless/translation/overview.md) - このドキュメントジャーニーでは、ヘッドレステクノロジー、AEM によるヘッドレスコンテンツの提供方法、ヘッドレスコンテンツの翻訳方法について幅広く理解できます。
 
 * [AEM ヘッドレスチュートリアル](https://experienceleague.adobe.com/docs/experience-manager-learn/getting-started-with-aem-headless/overview.html?lang=ja) - これらの実践チュートリアルでは、AEM を使用してヘッドレスエンドポイントにコンテンツを配信するための様々なオプションの使用方法と、適切なオプションを選択する方法を調べます。
-* [GraphQL API を使用したヘッドレスコンテンツ管理](https://experienceleague.adobe.com/ja?Solution=Experience+Manager&Solution=Experience+Manager+Sites&Solution=Experience+Manager+Forms&Solution=Experience+Manager+Screens&launch=ExperienceManager-D-1-2020.1.headless#courses) - AEM に実装されている GraphQL API の概要についてのコースです。 Adobe ID を使用した認証が必要です。
+* [GraphQL API を使用したヘッドレスコンテンツ管理](https://experienceleague.adobe.com/?Solution=Experience+Manager&Solution=Experience+Manager+Sites&Solution=Experience+Manager+Forms&Solution=Experience+Manager+Screens&launch=ExperienceManager-D-1-2020.1.headless#courses) - AEM に実装されている GraphQL API の概要についてのコースです。 Adobe ID を使用した認証が必要です。
 * [AEM Guides WKND - GraphQL](https://github.com/adobe/aem-guides-wknd-graphql)（英語のみ）- この GitHub プロジェクトには、AEM の GraphQL API を紹介するためのサンプルアプリケーションが含まれています。
 * [オーサリングの概念](/help/sites-authoring/author.md) - オーサーとパブリッシュの設定の詳細など、AEM のオーサリング環境に関する技術ドキュメント
 * [ページの公開](/help/sites-authoring/publishing-pages.md) - AEM でのコンテンツの公開に関する技術ドキュメント

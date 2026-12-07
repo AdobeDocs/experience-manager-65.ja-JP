@@ -502,7 +502,7 @@ AEM Forms を Adobe Forms と共にインストールして設定するには、
 
 #### IMS 設定の作成パート 1 {#creating-ims-config}
 
-Forms 変換ツールと正しく通信するようにサービスを設定するには、ユーザーは Adobe I/O に登録できるように Identity Management System（IMS）サービスを設定する必要があります。
+Forms 変換ツールと正しく通信するようにサービスを設定するには、ユーザーは Adobe I/O に登録できるように ID 管理システム（IMS）サービスを設定する必要があります。
 
 1. https://<aemserver>:<port>に移動し、「Adobe Experience」をクリックします。
 左上のManager/Tools/Security/Adobe IMS設定。
