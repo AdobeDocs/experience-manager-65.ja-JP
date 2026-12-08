@@ -152,7 +152,7 @@ AEM のオーサリング環境は、コンテンツを編成および編集す�
 
 * `name:*nmv*`
 * `name:AD*`
-文字の一致では、大文字と小文字は区別され*ません*。
+文字の一致では、大文字と小文字を区別*しません*。
 
 * `name:ad?nm??is.*`
 1 つのクエリ内で任意の数のワイルドカードを使用できます。
@@ -209,10 +209,10 @@ Web サイトコンソールには、[ページの現在のステータスに関
 * [編集](/help/sites-classic-ui-authoring/classic-page-author-edit-mode.md)
 これはデフォルトのモードで、ページの編集、コンポーネントの追加または削除、その他の変更を行うことができます。
 
-* [&#x200B; プレビュー](/help/sites-classic-ui-authoring/classic-page-author-edit-content.md#previewing-pages)
+* [ プレビュー](/help/sites-classic-ui-authoring/classic-page-author-edit-content.md#previewing-pages)
 このモードでは、最終形式でweb サイトに表示されているかのように、ページをプレビューできます。
 
-* [&#x200B; デザイン](/help/sites-classic-ui-authoring/classic-page-author-design-mode.md#main-pars-procedure-0)
+* [ デザイン](/help/sites-classic-ui-authoring/classic-page-author-design-mode.md#main-pars-procedure-0)
 このモードでは、アクセス可能なコンポーネントを設定することで、ページのデザインを編集できます。
 
 >[!NOTE]
