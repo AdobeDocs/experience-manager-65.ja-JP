@@ -89,7 +89,7 @@ MySQL Workbenchが最初に起動された場合、他の目的で既に使用�
 
 ### 新しい接続設定 {#new-connection-settings}
 
-1. `MySQL Connections`の右側にある`+` アイコンを選択します。
+1. `MySQL Connections`の右側にある`+` アイコンをSelectします。
 1. ダイアログ `Setup New Connection`で、プラットフォームに適した値を入力します
 
    デモ用に、オーサーのAEM インスタンスとMySQLを同じサーバー上に置きます。
@@ -101,7 +101,7 @@ MySQL Workbenchが最初に起動された場合、他の目的で既に使用�
    * パスワード：`no password by default`
    * 既定のスキーマ：`leave blank`
 
-1. 実行中のMySQL サービスへの接続を確認するには、`Test Connection`を選択します
+1. 実行中のMySQL サービスへの接続を確認するためのSelect `Test Connection`
 
 **メモ**:
 
@@ -126,17 +126,17 @@ SQL スクリプトは、AEM リポジトリから取得されます。
 
    * 例：[http://localhost:4502/crx/de](http://localhost:4502/crx/de)
 
-1. /libs/social/config/datastore/dsrp/schema フォルダーを選択します
+1. /libs/social/config/datastore/dsrp/schema フォルダーをSelectします
 1. `init-schema.sql`をダウンロード
 
    ![database-schema-crxde](assets/database-schema-crxde.png)
 
 スキーマをダウンロードする方法の1つは、次のとおりです。
 
-* Sql ファイルの`jcr:content` ノードを選択します
+* sql ファイルの`jcr:content` ノードをSelectします
 * `jcr:data` プロパティの値がビューリンクであることに注意してください
 
-* 表示リンクを選択して、データをローカルファイルに保存します
+* データをローカルファイルに保存するためのビューリンクをSelectする
 
 ### DSRP データベースの作成 {#create-the-dsrp-database}
 
@@ -149,7 +149,7 @@ SQL スクリプトは、AEM リポジトリから取得されます。
 MySQL Workbenchの
 
 * ファイル プルダウンメニューから、**[!UICONTROL SQL スクリプトを開く]** オプションを選択します
-* ダウンロードした`init_schema.sql` スクリプトを選択
+* ダウンロードした`init_schema.sql` スクリプトをSelectします
 
 ![select-sql-script](assets/select-sql-script.png)
 
@@ -182,7 +182,7 @@ MySQLがAEMとは異なるサーバーで実行される場合、JDBC コネク�
   * 例：[http://localhost:4502/system/console/configMgr](http://localhost:4502/system/console/configMgr)
 
 * `Day Commons JDBC Connections Pool`を探します
-* 接続設定を作成するには、`+` アイコンを選択します。
+* 接続設定を作成するには、`+` アイコンをSelectします。
 
   ![configure-jdbc-connection](assets/configure-jdbc-connection.png)
 

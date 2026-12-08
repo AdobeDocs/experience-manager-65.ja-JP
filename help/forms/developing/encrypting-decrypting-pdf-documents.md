@@ -1,6 +1,6 @@
 ---
 title: PDF ドキュメントの暗号化および復号化
-description: 暗号化サービスを使用して、ドキュメントを暗号化および復号化します。 暗号化サービスタスクには、次の内容が含まれます。PDF ドキュメントのパスワードによる暗号化、PDF ドキュメントの証明書による暗号化、PDF ドキュメントからのパスワードによる暗号化の削除、PDF ドキュメントからの証明書による暗号化の削除、他のサービス操作を可能にする PDF ドキュメントのロック解除、保護された PDF ドキュメントの暗号化の種類の決定。
+description: 暗号化サービスを使用して、ドキュメントを暗号化および復号します。 暗号化サービスタスクには、次の内容が含まれます。PDF ドキュメントのパスワードによる暗号化、PDF ドキュメントの証明書による暗号化、PDF ドキュメントからのパスワードによる暗号化の削除、PDF ドキュメントからの証明書による暗号化の削除、他のサービス操作を可能にする PDF ドキュメントのロック解除、保護された PDF ドキュメントの暗号化の種類の決定。
 contentOwner: admin
 content-type: reference
 products: SG_EXPERIENCEMANAGER/6.5/FORMS
@@ -38,7 +38,7 @@ ht-degree: 98%
 
 **暗号化サービスについて**
 
-暗号化サービスを使用すると、ドキュメントの暗号化および復号化が可能になります。 ドキュメントが暗号化されると、その内容が読み取れなくなります。 許可されたユーザーは、ドキュメントを復号化して、コンテンツにアクセスできます。 PDF ドキュメントがパスワードで暗号化されている場合、Adobe Reader または Adobe Acrobat でドキュメントを表示するには、ユーザーはオープンパスワードを指定する必要があります。 同様に、PDF ドキュメントが証明書で暗号化されている場合、ユーザーが PDF ドキュメントを復号化するには、その PDF ドキュメントの暗号化に使用された証明書（秘密鍵）に対応した公開鍵が必要です。
+暗号化サービスを使用すると、ドキュメントの暗号化および復号が可能になります。 ドキュメントが暗号化されると、その内容が読み取れなくなります。 許可されたユーザーは、ドキュメントを復号化して、コンテンツにアクセスできます。 PDF ドキュメントがパスワードで暗号化されている場合、Adobe Reader または Adobe Acrobat でドキュメントを表示するには、ユーザーはオープンパスワードを指定する必要があります。 同様に、PDF ドキュメントが証明書で暗号化されている場合、ユーザーが PDF ドキュメントを復号化するには、その PDF ドキュメントの暗号化に使用された証明書（秘密鍵）に対応した公開鍵が必要です。
 
 暗号化サービスを使用して、次のタスクを実行できます。
 
@@ -47,7 +47,7 @@ ht-degree: 98%
 * PDF ドキュメントからパスワードベースの暗号化を削除します。 （[パスワード暗号化を削除](encrypting-decrypting-pdf-documents.md#removing-password-encryption)を参照してください）。
 * PDF ドキュメントから証明書ベースの暗号化を削除します。 （[証明書ベースの暗号化の削除](encrypting-decrypting-pdf-documents.md#removing-certificate-based-encryption)を参照してください）。
 * 他のサービス操作を実行できるように、PDF ドキュメントのロックを解除します。 例えば、パスワードで暗号化された PDF ドキュメントのロックが解除された後に、デジタル署名を適用できます。 （[暗号化された PDF ドキュメントのロック解除](encrypting-decrypting-pdf-documents.md#unlocking-encrypted-pdf-documents)を参照してください）。
-* 保護された PDF ドキュメントの暗号化のタイプを決定します。 （[暗号化タイプの決定](encrypting-decrypting-pdf-documents.md#determining-encryption-type)を参照してください）。
+* 保護された PDF ドキュメントの暗号化タイプを決定します。 （[暗号化タイプの決定](encrypting-decrypting-pdf-documents.md#determining-encryption-type)を参照してください）。
 
 >[!NOTE]
 >
@@ -98,11 +98,11 @@ PDF ドキュメントをパスワードで暗号化する場合、ユーザー�
 
 **暗号化の実行時オプションを設定**
 
-パスワードを使用して PDF ドキュメントを暗号化するには、2 つのパスワード値を含む 4 つの値を指定します。 最初のパスワード値は、PDF ドキュメントの暗号化に使用され、PDF ドキュメントを開く際に指定する必要があります。 2 つ目のパスワード値は、プライマリパスワード値と呼ばれ、PDF ドキュメントから暗号化を削除するために使用されます。 パスワード値では大文字と小文字が区別され、これら 2 つのパスワード値を同じ値にすることはできません。
+パスワードを使用して PDF ドキュメントを暗号化するには、2 つのパスワード値を含む 4 つの値を指定します。 最初のパスワード値は、PDF ドキュメントの暗号化に使用され、PDF ドキュメントを開く際に指定する必要があります。 2 つ目のパスワード値は、マスターパスワード値と呼ばれ、PDF ドキュメントから暗号化を削除するために使用されます。 パスワード値では大文字と小文字を区別し、これら 2 つのパスワード値を同じ値にすることはできません。
 
 暗号化する PDF ドキュメントリソースを指定します。 PDF ドキュメント全体、ドキュメントのメタデータ以外のすべて、またはドキュメントの添付ファイルのみを暗号化できます。 ドキュメントの添付ファイルのみを暗号化する場合、添付ファイルにアクセスしようとすると、ユーザーにパスワードの入力が求められます。
 
-PDF ドキュメントを暗号化する際に、保護されたドキュメントに関連付けられた権限を指定できます。 権限を指定すると、パスワードで暗号化されたPDF ドキュメントを開いたユーザーが実行できるアクションを制御できます。 例えば、フォームデータを正常にエクストラクトするには、以下の権限を設定する必要があります。
+PDF ドキュメントを暗号化する際に、保護されたドキュメントに関連付けられた権限を指定できます。 権限を指定すると、パスワードで暗号化されたPDF ドキュメントを開いたユーザーが実行できるアクションを制御できます。 例えば、フォームデータを正常に抽出するには、以下の権限を設定する必要があります。
 
 * PASSWORD_EDIT_ADD
 * PASSWORD_EDIT_MODIFY
@@ -121,7 +121,7 @@ PDF ドキュメントを暗号化する際に、保護されたドキュメン�
 
 **関連トピック**
 
-[Java API を使用して PDFドキュメントを暗号化](encrypting-decrypting-pdf-documents.md#encrypt-a-pdf-document-using-the-java-api)
+[Java API を使用して PDF ドキュメントを暗号化](encrypting-decrypting-pdf-documents.md#encrypt-a-pdf-document-using-the-java-api)
 
 [Web サービス API を使用した PDF ドキュメントの暗号化](encrypting-decrypting-pdf-documents.md#encrypting-a-pdf-document-using-the-web-service-api)
 
@@ -139,7 +139,7 @@ PDF ドキュメントを暗号化する際に、保護されたドキュメン�
 
 1. プロジェクトファイルを含めます。
 
-   Java プロジェクトのクラスパスにクライアントの JAR ファイル（adobe-livecycle-client.jar など）を含めます。
+   Java プロジェクトのクラスパスにクライアントの JAR ファイル（adobe-encryption-client.jar など）を含めます。
 
 1. 暗号化クライアント API を作成します。
 
@@ -264,7 +264,7 @@ PDF ドキュメントを暗号化する際に、保護されたドキュメン�
 
 >[!NOTE]
 >
->暗号化された PDF ドキュメントを AEM Forms リポジトリにアップロードすると、PDF ドキュメントを復号化して XDP コンテンツをエクストラクトすることはできません。 ドキュメントを AEM Forms リポジトリにアップロードする前に、ドキュメントを暗号化しないことをお勧めします。 （[リソースの書き込み](/help/forms/developing/aem-forms-repository.md#writing-resources) を参照。）
+>暗号化された PDF ドキュメントを AEM Forms リポジトリにアップロードすると、PDF ドキュメントを復号して XDP コンテンツを抽出することはできません。 ドキュメントを AEM Forms リポジトリにアップロードする前に、ドキュメントを暗号化しないことをお勧めします。 （[リソースの書き込み](/help/forms/developing/aem-forms-repository.md#writing-resources) を参照。）
 
 >[!NOTE]
 >
@@ -318,7 +318,7 @@ PDF ドキュメントを証明書で暗号化するには、PDF ドキュメン
 
 **証明書で暗号化された PDF ドキュメントの作成**
 
-セキュリティで保護されていない PDF ドキュメントを取得し、証明書を参照しながら、実行時オプションを設定したら、証明書で暗号化された PDF ドキュメントを作成できます。 暗号化された PDF ドキュメントを復号化するには、対応する公開鍵が必要になります。
+セキュリティで保護されていない PDF ドキュメントを取得し、証明書を参照して実行時オプションを設定したら、証明書で暗号化された PDF ドキュメントを作成できます。 暗号化された PDF ドキュメントを復号するには、対応する公開鍵が必要になります。
 
 **暗号化された PDF ドキュメントを PDF ファイルとして保存**
 
@@ -328,7 +328,7 @@ PDF ドキュメントを証明書で暗号化するには、PDF ドキュメン
 
 [Java API を使用して証明書で PDF ドキュメントを暗号化](encrypting-decrypting-pdf-documents.md#encrypt-a-pdf-document-with-a-certificate-using-the-java-api)
 
-[Web サービス API を使用して 証明書により PDF ドキュメントを暗号化](encrypting-decrypting-pdf-documents.md#encrypt-a-pdf-document-with-a-certificate-using-the-web-service-api)
+[Web サービス API を使用して証明書により PDF ドキュメントを暗号化](encrypting-decrypting-pdf-documents.md#encrypt-a-pdf-document-with-a-certificate-using-the-web-service-api)
 
 [AEM Forms Java ライブラリファイルを含める](/help/forms/developing/invoking-aem-forms-using-java.md#including-aem-forms-java-library-files)
 
@@ -340,7 +340,7 @@ PDF ドキュメントを証明書で暗号化するには、PDF ドキュメン
 
 ### Java API を使用して証明書で PDF ドキュメントを暗号化 {#encrypt-a-pdf-document-with-a-certificate-using-the-java-api}
 
-暗号化 API（Java）を使用して、証明書により PDF ドキュメントを暗号化します。
+暗号化 API（Java）を使用して、証明書により PDF ドキュメントを暗号化します：
 
 1. プロジェクトファイルを含めます。
 
@@ -542,7 +542,7 @@ Encryption API（Web サービス）を使用して、PDF ドキュメントを�
 
 ### Java API を使用して証明書ベースの暗号化を削除 {#remove-certificate-based-encryption-using-the-java-api}
 
-暗号化 API（Java）を使用して、PDF ドキュメントから証明書ベースの暗号化を削除します。
+暗号化 API（Java）を使用して、PDF ドキュメントから証明書ベースの暗号化を削除します。:
 
 1. プロジェクトファイルを含めます。
 
@@ -697,7 +697,7 @@ PDF ドキュメントからパスワードベースの暗号化を削除する�
 
 ### Java API を使用したパスワードベースの暗号化の削除 {#remove-password-based-encryption-using-the-java-api}
 
-暗号化 API（Java）を使用して、PDF ドキュメントからパスワードベースの暗号化を削除します。
+暗号化 API（Java）を使用して、PDF ドキュメントからパスワードベースの暗号化を削除するには：
 
 1. プロジェクトファイルを含めます。
 
@@ -788,7 +788,7 @@ Encryption API（web サービス）を使用して、パスワードベース�
 
 ## 暗号化された PDF 文書のロック解除 {#unlocking-encrypted-pdf-documents}
 
-パスワードまたは証明書で暗号化された PDF ドキュメントは、別の AEM Forms で操作する前に、ロックを解除する必要があります。 暗号化された PDF ドキュメントに対して操作を実行しようとすると、例外が発生します。 暗号化された PDF ドキュメントのロックを解除すると、そのドキュメントに対する操作を実行できるようになります。 Acrobat Reader DC 拡張機能サービスなど、別のサービスがそのような操作を行う可能性があります。
+パスワードまたは証明書で暗号化された PDF ドキュメントは、そのドキュメントに対して別の AEM Forms 操作を実行する前に、ロックを解除する必要があります。 暗号化された PDF ドキュメントに対して操作を実行しようとすると、例外が発生します。 暗号化された PDF ドキュメントのロックを解除すると、そのドキュメントに対して 1 つ以上の操作を実行できるようになります。 これらの操作は、Acrobat Reader DC Extensions サービスなど、他のサービスに属する場合があります。
 
 >[!NOTE]
 >
@@ -826,7 +826,7 @@ Encryption API（web サービス）を使用して、パスワードベース�
 
 **ドキュメントのロックを解除**
 
-パスワードで暗号化された PDF ドキュメントのロックを解除するには、暗号化されたPDF ドキュメントと、パスワードで暗号化された PDF ドキュメントを開くために使用するパスワード値の両方が必要です。 この値は、パスワードで PDF ドキュメントを暗号化する際に指定します。 （[パスワードを使用した PDF ドキュメントの暗号化](encrypting-decrypting-pdf-documents.md#encrypting-pdf-documents-with-a-password)を参照。）
+パスワードで暗号化された PDF ドキュメントのロックを解除するには、暗号化された PDF ドキュメントと、パスワードで暗号化された PDF ドキュメントを開くために使用するパスワード値の両方が必要です。 この値は、パスワードで PDF ドキュメントを暗号化する際に指定します。 （[パスワードを使用した PDF ドキュメントの暗号化](encrypting-decrypting-pdf-documents.md#encrypting-pdf-documents-with-a-password)を参照。）
 
 証明書で暗号化された PDF ドキュメントのロックを解除するには、暗号化された PDF ドキュメントと、PDF ドキュメントの暗号化に使用された秘密鍵に対応する公開鍵のエイリアス値の両方が必要です。
 
@@ -880,7 +880,7 @@ Encryption API（Java）を使用して、暗号化された PDF ドキュメン
 
    `unlockPDFUsingPassword` および `unlockPDFUsingCredential` メソッドは両方とも、別の AEM Forms Java メソッドに渡して操作を実行する `com.adobe.idp.Document` オブジェクトを返します。
 
-1. AEM Forms 操作を実行します。
+1. AEM Forms で操作を実行します。
 
    ロックが解除された PDF ドキュメントに対して AEM Forms 操作を実行し、ビジネス要件を満たします。 例えば、ロック解除された PDF ドキュメントに使用権限を適用する場合、`unlockPDFUsingPassword` または `unlockPDFUsingCredential` メソッドによって返された `com.adobe.idp.Document` オブジェクトを `ReaderExtensionsServiceClient` オブジェクトの `applyUsageRights` メソッドに渡します。
 
@@ -959,7 +959,7 @@ Encryption API（Java）を使用して、暗号化された PDF ドキュメン
 
 ## 暗号化タイプの決定 {#determining-encryption-type}
 
-Java 暗号化サービス API または web サービス 暗号化サービス API を使用して、PDF ドキュメントを保護する暗号化の種類をプログラムで判断できます。 PDF ドキュメントが暗号化されているかどうか、また暗号化されている場合は、暗号化タイプを動的に判断する必要が生じる場合があります。 例えば、PDF ドキュメントをパスワードベースの暗号化で保護するか、Rights Management ポリシーで保護するかを指定できます。
+Java 暗号化サービス API または web サービス 暗号化サービス API を使用して、PDF ドキュメントを保護する暗号化の種類をプログラムで判断できます。 PDF ドキュメントが暗号化されているかどうか、また暗号化されている場合は、暗号化タイプを動的に判断する必要が生じる場合があります。 例えば、PDF ドキュメントがパスワードベースの暗号化で保護されているか、Rights Management ポリシーで保護されているかを判断できます。
 
 PDF ドキュメントは、次のタイプの暗号化で保護できます。
 
@@ -999,11 +999,11 @@ PDF ドキュメントを保護する暗号化のタイプを判断するには�
 
 **暗号化された PDF ドキュメントを取得**
 
-保護する暗号化のタイプを判断するには、PDF ドキュメントを入手します。
+PDF ドキュメントを保護している暗号化のタイプを判断するには、PDF ドキュメントを入手します。
 
 **暗号化タイプの決定**
 
-PDF ドキュメントを保護している暗号化のタイプを判別できます。 PDF ドキュメントが保護されていない場合、暗号化サービスは、PDF ドキュメントが保護されていないことを通知します。
+PDF ドキュメントを保護している暗号化のタイプを判別できます。 PDF ドキュメントが保護されていない場合、暗号化サービスは、その PDF ドキュメントがセキュリティ保護されていないことを通知します。
 
 **関連項目**
 
@@ -1015,13 +1015,13 @@ PDF ドキュメントを保護している暗号化のタイプを判別でき�
 
 [接続プロパティの設定](/help/forms/developing/invoking-aem-forms-using-java.md#setting-connection-properties)
 
-[Encryption サービス API のクイックスタート](/help/forms/developing/encryption-service-java-api-quick.md#encryption-service-java-api-quick-start-soap)
+[暗号化サービス API のクイックスタート](/help/forms/developing/encryption-service-java-api-quick.md#encryption-service-java-api-quick-start-soap)
 
 [ポリシーを使用したドキュメントの保護](/help/forms/developing/protecting-documents-policies.md#protecting-documents-with-policies)
 
 ### Java API を使用した暗号化タイプの決定 {#determine-the-encryption-type-using-the-java-api}
 
-Encryption API（Java）を使用して、PDF ドキュメントを保護する暗号化タイプを決定します。
+暗号化 API（Java）を使用して、PDF ドキュメントを保護する暗号化タイプを決定します。
 
 1. プロジェクトファイルを含めます。
 

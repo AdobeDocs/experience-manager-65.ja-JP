@@ -595,10 +595,10 @@ SocialEvent `topic`= com/adobe/cq/social/moderation
 
   * **名前**：`badgingRules`
   * **型**：`String`
-  * **Multi**&#x200B;を選択
-  * **追加**&#x200B;を選択
+  * Select **Multi**
+  * Select **Add**
   * `/libs/settings/community/badging/rules/forums-badging` と入力します。
-  * **+**&#x200B;を選択
+  * Select **+**
   * `/libs/settings/community/badging/rules/comments-badging` と入力します。
   * 「**OK**」を選択します。
 
@@ -606,10 +606,10 @@ SocialEvent `topic`= com/adobe/cq/social/moderation
 
   * **名前**：`scoringRules`
   * **型**：`String`
-  * **Multi**&#x200B;を選択
-  * **追加**&#x200B;を選択
+  * Select **Multi**
+  * Select **Add**
   * `/libs/settings/community/scoring/rules/forums-scoring` と入力します。
-  * **+**&#x200B;を選択
+  * Select **+**
   * `/libs/settings/community/scoring/rules/comments-scoring` と入力します。
   * 「**OK**」を選択します。
 
@@ -643,7 +643,7 @@ SocialEvent `topic`= com/adobe/cq/social/moderation
 
   * ログアウトし、別のコミュニティメンバーとしてログインします（例：aaron.mcdonald@mailinator.com/password）。
 
-* フォーラムを選択します。
+* Select The Forum.
 
 これは、最初のフォーラムのバッジルールの最初のしきい値がスコア 1であるため、フォーラムの投稿で表示されるブロンズバッジをコミュニティメンバーに獲得する必要があります。
 
