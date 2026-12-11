@@ -30,7 +30,7 @@ ht-degree: 67%
 
 この記事では、AEM Formsの既知の問題を解決し、システムの安定性を向上させ、パフォーマンスを向上させるために実装された重要な修正について説明します。
 
-この記事は、AEM 6.5 Forms（LTS以外）に適用されます。 AEM 6.5 LTS デプロイメントについては、[Adobe Experience Manager Forms 6.5 LTS ホットフィックス &#x200B;](https://experienceleague.adobe.com/en/docs/experience-manager-65-lts/content/forms/adobe-experience-manager-forms-65-lts-hotfixes)を参照してください。
+この記事は、AEM 6.5 Forms（LTS以外）に適用されます。 AEM 6.5 LTS デプロイメントについては、[Adobe Experience Manager Forms 6.5 LTS ホットフィックス &#x200B;](https://experienceleague.adobe.com/ja/docs/experience-manager-65-lts/content/forms/adobe-experience-manager-forms-65-lts-hotfixes)を参照してください。
 
 >[!NOTE]
 >
