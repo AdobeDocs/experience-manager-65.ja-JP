@@ -57,7 +57,7 @@ ht-degree: 77%
 
   * Red Hat® Enterprise Linux® 9（Kernel 4.x、64 ビット版）
 
-* [ セキュアファイル添付コンポーネント ](https://experienceleague.adobe.com/ja/docs/experience-manager-core-components/using/adaptive-forms/adaptive-forms-components/file-attachment)：セキュリティ対策として、コンポーネントは、許可されたファイルタイプチェックをバイパスしようとする拡張機能が変更されたファイルの送信を防ぐようになりました。 有効なファイルタイプのみが受け入れられるように、このようなファイルは送信中にブロックされます。
+* [&#x200B; セキュアファイル添付コンポーネント &#x200B;](https://experienceleague.adobe.com/ja/docs/experience-manager-core-components/using/adaptive-forms/adaptive-forms-components/file-attachment)：セキュリティ対策として、コンポーネントは、許可されたファイルタイプチェックをバイパスしようとする拡張機能が変更されたファイルの送信を防ぐようになりました。 有効なファイルタイプのみが受け入れられるように、このようなファイルは送信中にブロックされます。
 
 ## AEM 6.5 サービスパック 22 - 2024年11月21日（PT）
 
@@ -77,7 +77,7 @@ IPTC タブは、[!UICONTROL 代替テキスト]と[!UICONTROL 詳細な説明]�
 
 * [PDF アクセシビリティに対する Table of Content API](/help/forms/using/aem-document-services-programmatically.md#auto-tag-pdf-documents-auto-tag-api) - OSGi 上の AEM Forms では、アクセシビリティ標準の PDF を強化する新しい TOC Tag API をサポートするようになりました。 これにより、支援テクノロジーを使用するユーザーが PDF にアクセスしやすくなります。
 
-* [ フラグメント XDPの解決](/help/forms/using/assembler-service.md#resolve-references-on-crx-repository-resolve-references-on-crx-repository) - OSGi上のAEM Formsで、プライマリ XDPで参照され、Adobe CRX リポジトリに保存されているフラグメント XDPが解決されるようになりました。
+* [&#x200B; フラグメント XDPの解決](/help/forms/using/assembler-service.md#resolve-references-on-crx-repository-resolve-references-on-crx-repository) - OSGi上のAEM Formsで、プライマリ XDPで参照され、Adobe CRX リポジトリに保存されているフラグメント XDPが解決されるようになりました。
 
 * [PDF/A コンプライアンスの機能強化](/help/forms/developing/pdf-a-documents.md#converting-documents-to-pdfa-documents-converting-documents-to-pdf-a-documents) - ユーザーは、アクセシビリティを確保し、これらの標準に準拠していることを確認しながら、アーカイブ目的でPDFをPDF/A形式（1a、2a、3a）に変換できるようになりました。
 
@@ -87,12 +87,12 @@ IPTC タブは、[!UICONTROL 代替テキスト]と[!UICONTROL 詳細な説明]�
 
 ベータ版の機能は、新しいイノベーションにアクセスし、開発を支援する機会を提供します。 お使いの環境でベータ版機能を有効にすることに興味がありますか？ 興味のある機能のリストを添えて、公式アドレスから aem-forms-ea@adobe.com にメールを送信してください。
 
-* [hCaptcha](/help/forms/using/integrate-adaptive-forms-hcaptcha.md)および[Cloudflare Turnstile CAPTCHA サービス ](/help/forms/using/integrate-adaptive-forms-turnstile.md): AEM Formsでは、次のCaptcha サービスをサポートしています。
+* [hCaptcha](/help/forms/using/integrate-adaptive-forms-hcaptcha.md)および[Cloudflare Turnstile CAPTCHA サービス &#x200B;](/help/forms/using/integrate-adaptive-forms-turnstile.md): AEM Formsでは、次のCaptcha サービスをサポートしています。
   * hCaptcha は、チェックボックスウィジェットを使用してユーザーに入力を要求し、ボット、スパム、自動化された不正使用からフォームを保護します。 これにより、ユーザーのみが続行し、オンライン取引のセキュリティが強化されます。
   * Cloudflare Turnstileは、自動ボット、悪意のある攻撃、スパム、および不要な自動トラフィックからフォームを保護することを目的としたセキュリティ対策を提供します。 フォームの送信を許可する前に、ユーザーが個人であることを確認するためのチェックボックスが表示されます。
 
 * アダプティブフォームのバージョン管理：
-  * [ アダプティブフォームの複数のバージョンを作成](/help/forms/using/add-versioning-reviews-comments.md) – 既存のフォームのバリエーションをユーザーが簡単に管理できるようになりました。 このプロセスにより、合理化された単一のワークフロー内で、バージョン管理をシンプルに、フォーム最適化の比較を容易に行えるようになります。
+  * [&#x200B; アダプティブフォームの複数のバージョンを作成](/help/forms/using/add-versioning-reviews-comments.md) – 既存のフォームのバリエーションをユーザーが簡単に管理できるようになりました。 このプロセスにより、合理化された単一のワークフロー内で、バージョン管理をシンプルに、フォーム最適化の比較を容易に行えるようになります。
   * [アダプティブフォームの比較](/help/forms/using/compare-forms-core-components.md)：ユーザーは 2 つのフォームを簡単に比較して、その違いを特定できるようになりました。 チームメンバーがリビジョンを比較し、変更を効率的に議論できるので、共同作業がスムーズになります。
 
 ## AEM 6.5 サービスパック 21 - 2024年6月6日（PT）
@@ -207,7 +207,7 @@ AEM 6.5 Forms on JEE 環境に最新ソフトウェアをインストールし�
 
   これらの操作を実行する場合、アセットの場所に移動してアセットのプロパティを表示する必要はありません。
 
-* **Dynamic Media _スナップショット_**を使用すると、テスト画像またはDynamic Media URLを使用して、画像修飾子やスマートイメージングの最適化（WebPまたはAVIF出力、圧縮、スケーリングなど）をプレビューできます。 その後、各設定が画質とファイルサイズにどのように影響するかを即座に比較できます。
+* **Dynamic Media _スナップショット_**&#x200B;を使用すると、テスト画像またはDynamic Media URLを使用して、画像修飾子やスマートイメージングの最適化（WebPまたはAVIF出力、圧縮、スケーリングなど）をプレビューできます。 その後、各設定が画質とファイルサイズにどのように影響するかを即座に比較できます。
 詳しくは、[Dynamic Media スナップショット](https://experienceleague.adobe.com/ja/docs/experience-manager-learn/assets/dynamic-media/images/dynamic-media-snapshot)を参照してください。
 * **Dynamic Media での DASH ストリーミング** - CMAF が有効な Dynamic Media ビデオ配信で、アダプティブストリーミング用の新しいプロトコル（DASH - HTTP での動的アダプティブストリーミング）が開始されました。 すべての地域で利用可能です。
 * **Experience Manager SitesとコンテンツフラグメントをAssets Next-Generation Dynamic Mediaと統合** - ユーザーは、Experience Manager Sites 6.5でクラウドホスティングされたアセットを使用できるようになりました。 オンプレミスまたはManaged Servicesインスタンスでアセットをオーサリングし、配信することができます。
