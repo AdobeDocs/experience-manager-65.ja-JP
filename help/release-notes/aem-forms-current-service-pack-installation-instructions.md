@@ -21,10 +21,10 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: ed215ea94e2db8589da7734dd4533fb0e55043d4
+source-git-commit: 7d781d6f338b6f06230cf712b84080b92f600875
 workflow-type: tm+mt
-source-wordcount: '2293'
-ht-degree: 86%
+source-wordcount: '2296'
+ht-degree: 58%
 ---
 # AEM 6.5 Forms サービスパックのインストール手順 {#aem-form-patch-installation-instructions}
 
@@ -39,19 +39,19 @@ ht-degree: 86%
 
 >[!NOTE]
 >
->修正された問題の一覧については、最新の[AEM サービスパックリリースノート](https://experienceleague.adobe.com/docs/experience-manager-65/release-notes/release-notes.html?lang=ja)を参照してください。
+>修正された問題の一覧については、最新の[AEM サービスパックリリースノート](/help/release-notes/release-notes.md)を参照してください。
 
 ## Experience Manager Forms 6.5 に含まれる内容
 
-Adobe Experience Manager（AEM）Forms サービスパックには、お客様からリクエストされた主な機能強化、パフォーマンス、安定性、セキュリティの改善など、新機能およびアップグレードされた機能が含まれています。 AEM Forms では、最新の機能と改善を提供するために、サービスパックを定期的にリリースしています。 テクノロジースタックに応じて次のいずれかのパスを選択し、お使いの環境にサービスパックをダウンロードしてインストールします。
+Adobe Experience Manager（AEM）Forms サービスパックには、パフォーマンス、安定性、セキュリティの向上など、新機能とアップグレードされた機能が含まれています。 AEM Formsは、最新の機能と機能強化を提供するために、定期的にサービスパックをリリースします。 テクノロジースタックに応じて、次のいずれかのパスを選択して、環境にサービスパックをダウンロードしてインストールします。
 
-* [JEE 環境の AEM Forms へのサービスパックのダウンロードおよびインストール](#download-and-install-for-jee-service-pack)
-* [OSGi 環境の AEM Forms へのサービスパックのダウンロードおよびインストール](#download-and-install-for-osgi-service-pack)
+* [JEE上のAEM Forms Service Packのダウンロードとインストール &#x200B;](#download-and-install-for-jee-service-pack)
+* [OSGi](#download-and-install-for-osgi-service-pack)でAEM Formsのサービスパックをダウンロードしてインストールする
 
 >[!NOTE]
 >
-> * アドビは、6 回目のサービスパックごとに完全なインストーラーをリリースしています。 AEM 6.5 Forms サービスパック 18（6.5.18.0）は、最新の JEE の完全なインストーラーです。 完全なインストーラーが新しいプラットフォームをサポートするのに対して、通常のサービスパックインストーラーには新機能、バグ修正、一般的な改善が含まれます。 新規インストールを実行する場合や、JEE 環境上の AEM 6.5 Forms の最新ソフトウェアを使用することを計画している場合は、AEM 6.5 Forms インストーラー（2019年4月8日（PT）にリリース）または AEM 6.5.12.0 Forms インストーラー（2022年3月3日（PT）にリリース）ではなく、JEE 上のAEM 6.5.18.0 Forms の完全なインストーラー（2023年8月31日（PT）にリリース）を使用することをお勧めします。 完全なインストーラーを使用した後、最新のサービスパックをインストールします。
-> * [AEM 6.5 クイックスタート](https://experienceleague.adobe.com/docs/experience-manager-65/deploying/deploying/deploy.html?lang=ja)で使用できるアダプティブフォームなどの AEM Forms 機能は、探索と評価のみを目的としています。 実稼動環境で使用する場合は、AEM Forms の有効なライセンスを取得することが不可欠です。
+> * アドビは、6 回目のサービスパックごとに完全なインストーラーをリリースしています。 AEM 6.5 Forms サービスパック 18（6.5.18.0）は、最新の JEE の完全なインストーラーです。 フルインストーラーは新しいプラットフォームをサポートし、通常のサービスパックインストーラーには新機能、バグ修正、一般的な改善が含まれています。 新しいインストールまたはJEE上のAEM 6.5 Formsの最新ソフトウェアを使用する場合は、Adobeでは、古いバージョンではなく、JEE上のAEM 6.5.18.0 Forms フルインストーラーを使用することをお勧めします。 完全なインストーラーを使用した後、最新のサービスパックをインストールします。
+> * [AEM 6.5 QuickStart](https://experienceleague.adobe.com/ja/docs/experience-manager-65/content/implementing/deploying/deploying/deploy)で利用できるアダプティブ FormsなどのAEM Forms機能は、評価目的でのみ使用できます。 実稼動環境で使用する場合は、AEM Forms の有効なライセンスを取得することが不可欠です。
 
 <!--
 
@@ -64,7 +64,7 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
 
 -->
 
-## JEE 環境の AEM Forms へのサービスパックのダウンロードおよびインストール {#download-and-install-for-jee-service-pack}
+## JEE上のAEM Forms Service Packのダウンロードとインストール {#download-and-install-for-jee-service-pack}
 
 <!--
 ![JEE Installation](/help/forms/using/assets/jeeinstallation.png)
@@ -72,23 +72,23 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
 
 +++&#x200B;1. 既存の環境のバックアップ
 
-1. [CRX リポジトリ、データベーススキーマ、GDS（グローバルドキュメントストレージ）](https://experienceleague.adobe.com/docs/experience-manager-65/forms/administrator-help/aem-forms-backup-recovery/backing-aem-forms-data.html?lang=ja)をバックアップします。
+1. [Adobe CRX リポジトリ、データベーススキーマ、GDS （グローバルドキュメントストレージ） &#x200B;](https://experienceleague.adobe.com/ja/docs/experience-manager-65/content/forms/administrator-help/aem-forms-backup-recovery/backing-aem-forms-data)をバックアップします。
 1. &lt;*AEM_forms_root*>/deploy フォルダーをバックアップします。
 
 >[!NOTE]
 >
-> AEM サービスパックインストーラーを実行する前に、AEM のインストールディレクトリに対する書き込みアクセス権があることを確認します。
+> AEM サービスパックインストーラーを実行する前に、AEM インストールディレクトリに対する書き込みアクセス権限があることを確認してください。
 
 +++
 
 +++&#x200B;2. 必要なソフトウェアをダウンロードする
 
-* [AEM Forms on JEE サービスパック](https://experienceleague.adobe.com/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases.html?lang=ja)
+* [AEM Forms on JEE サービスパック](https://experienceleague.adobe.com/ja/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases)
 
 * [フラグメントサーブレット](https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=%2Fcontent%2Fsoftware-distribution%2Fen%2Fdetails.html%2Fcontent%2Fdam%2Faem%2Fpublic%2Fadobe%2Fpackages%2Fcq650%2Ffeaturepack%2Forg.apache.felix.http.servlet-api-1.2.0_fragment_full.jar)
 
-* [AEM サービスパック](https://experienceleague.adobe.com/docs/experience-manager-65/release-notes/release-notes.html?lang=ja)
-* [Forms アドオンパッケージ](https://experienceleague.adobe.com/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases.html?lang=ja)
+* [AEM サービスパック](/help/release-notes/release-notes.md)
+* [Forms アドオンパッケージ](https://experienceleague.adobe.com/ja/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases)
 
 
 +++
@@ -99,7 +99,7 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
 
 >[!NOTE]
 >
-> 最新バージョンの可用性を保証するには、前のバージョンがインストールされている場合でも、再頒布可能パッケージをインストールします。
+> 最新バージョンの可用性を保証するには、以前のバージョンがインストールされている場合でも、再頒布可能パッケージをインストールします。
 
 +++
 
@@ -115,18 +115,18 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
      * （Windows 64 ビット） `Windows_64Bit`\ `Disk1\InstData\VM`
 
    * **Linux®**
-     適切なディレクトリに移動し、シェルから`./aem65_cfp_install.bin`と入力します。
+     適切なディレクトリに移動し、シェルタイプ `./aem65_cfp_install.bin`から移動します。
 
      * （Linux®）`Linux/Disk1/InstData/NoVM`
 
    これにより、インストール手順を示すインストールウィザードが起動します。
 
 1. 最初のパネルで&#x200B;**[!UICONTROL 次へ]**&#x200B;をクリックします。
-1. **インストールフォルダーを選択**&#x200B;画面で、表示されるデフォルトの場所が既存のインストール場所であることを確認するか、または&#x200B;**[!UICONTROL 参照]**&#x200B;をクリックして AEM Forms がインストールされている別のフォルダーを選択してから、**[!UICONTROL 次へ]**&#x200B;をクリックします。
+1. **インストールフォルダー**&#x200B;画面で、表示されるデフォルトの場所が既存のインストールに適していることを確認するか、**[!UICONTROL 参照]**&#x200B;をクリックして、AEM Formsがインストールされている代替フォルダーを選択し、**[!UICONTROL 次へ]**&#x200B;をクリックします。
 1. サービスパックの概要情報を読み、**[!UICONTROL 次へ]**&#x200B;をクリックします。
 1. プリインストールの概要情報を読み、**[!UICONTROL インストール]**&#x200B;をクリックします。
 1. インストールが完了したら、「**[!UICONTROL 次へ]**」をクリックして、インストールされたファイルに対して Quick Fix アップデートを適用します。
-1. **[Windows のみ]：** 次のいずれかのステップを実行します。
+1. **[Windowsのみ]:**&#x200B;次のいずれかの手順を実行します。
 
    * **Configuration Manager を起動**&#x200B;オプションの選択を解除し、**[!UICONTROL 完了]**&#x200B;をクリックします。 `[aem-forms root]\configurationManager\bin` にある **ConfigurationManager.bat** ファイルを使用して **Configuration Manager** を実行します。
 
@@ -136,13 +136,13 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
      >
      >* **ConfigurationManager.bat** ファイルの更新または置き換えを行うと、.lax ファイルを手動で更新する必要がなくなります。
 
-1. **[UNIX ベース専用]：**&#x200B;**Configuration Manager を起動**&#x200B;チェックボックスは、デフォルトで選択されています。 **[!UICONTROL 完了]**&#x200B;をクリックして Configuration Manager をすぐに実行するか、**Configuration Manager** を後で実行するには、**Configuration Manager を起動**&#x200B;オプションの選択を解除してから、**[!UICONTROL 完了]**&#x200B;をクリックします。 `[AEM_forms_root]/configurationManager/bin` ディレクトリ内の適切なスクリプトを使用して、後で **Configuration Manager** を起動することができます。
+1. **[Unix ベースの場合のみ]:** システムは、デフォルトで「**設定マネージャーを開始**」チェックボックスを選択します。 **[!UICONTROL 完了]**&#x200B;をクリックして Configuration Manager をすぐに実行するか、**Configuration Manager** を後で実行するには、**Configuration Manager を起動**&#x200B;オプションの選択を解除してから、**[!UICONTROL 完了]**&#x200B;をクリックします。 `[AEM_forms_root]/configurationManager/bin` ディレクトリ内の適切なスクリプトを使用して、後で **Configuration Manager** を起動することができます。
 
-1. アプリケーションサーバーに応じて、以下のいずれかのドキュメントを選択し、*AEM Forms の設定とデプロイ*&#x200B;節の指示に従ってください。
+1. アプリケーションサーバーに応じて、次のいずれかのドキュメントを選択し、*AEM Formsの設定とデプロイ* セクションの手順に従います。
 
-   * [JBoss用AEM フォームのインストールとデプロイ®](https://www.adobe.com/go/learn_aemforms_installJBoss_65_jp)
-   * [WebSphere用AEM Formsのインストールとデプロイ®](https://www.adobe.com/go/learn_aemforms_installWebSphere_65_jp)
-   * [AEM Forms for WebLogicのインストールとデプロイ](https://www.adobe.com/go/learn_aemforms_installWebLogic_65_jp)
+   * [JBoss用AEM フォームのインストールとデプロイ®](https://helpx.adobe.com/content/dam/help/ja/experience-manager/6-5/forms/pdf/install-single-server-jboss.pdf)
+   * [WebSphere用AEM Formsのインストールとデプロイ®](https://helpx.adobe.com/content/dam/help/ja/experience-manager/6-5/forms/pdf/install-single-server-websphere.pdf)
+   * [AEM Forms for WebLogicのインストールとデプロイ](https://helpx.adobe.com/content/dam/help/ja/experience-manager/6-5/forms/pdf/install-single-server-weblogic.pdf)
    * [JBoss® クラスター用AEM フォームのインストールとデプロイ](https://helpx.adobe.com/content/dam/help/ja/experience-manager/6-5/forms/pdf/install-cluster-jboss.pdf)
    * [WebSphere® クラスター用AEM Formsのインストールとデプロイ](https://helpx.adobe.com/content/dam/help/ja/experience-manager/6-5/forms/pdf/install-cluster-websphere.pdf)
    * [WebLogic クラスター用AEM Formsのインストールとデプロイ](https://helpx.adobe.com/content/dam/help/ja/experience-manager/6-5/forms/pdf/install-cluster-weblogic.pdf)
@@ -150,9 +150,9 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
 
 >[!NOTE]
 >
->* JEE 上に AEM Forms サービスパックをインストールした後、appserver を再起動する前に、`crx-repository\install` フォルダーから Forms アドオンパッケージを削除する必要があります。 [ソフトウェア配布ポータル](https://experienceleague.adobe.com/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases.html?lang=ja)から、最新の Forms アドオンパッケージをダウンロードします。
->* SDK を再起動するには、「Ctrl + C」コマンドを使用することをお勧めします。 Java プロセスの停止など、別の方法を使用して AEM SDK を再起動すると、AEM 開発環境で不整合が生じる場合があります。
->* [JEE 上の AEM Forms の Spring Framework の脆弱性を軽減するためのホットフィックス](/help/release-notes/aem-forms-hotfix.md)の場合、クラスター環境にデプロイする際に、ロケーターが JDK 17 を使用して起動されていることを確認する必要があります。
+>* AEM Forms on JEE サービスパックをインストールした後、appserverを再起動する前に、`crx-repository\install` フォルダーからForms アドオンパッケージを削除する必要があります。 [ソフトウェア配布ポータル](https://experienceleague.adobe.com/ja/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases)から、最新の Forms アドオンパッケージをダウンロードします。
+>* SDKを停止するには、「Ctrl + C」コマンドを使用することをお勧めします。 Java プロセスを停止するなどの別の方法を使用してAEM SDKを再起動すると、AEM開発環境で不整合が生じます。
+>* JEE[&#128279;](/help/release-notes/aem-forms-hotfix.md)上のAEM FormsのSpring Frameworkの脆弱性を軽減するための ホットフィックスでは、クラスター環境にデプロイする際に、ロケーターがJDK 17を使用して開始されていることを確認することが不可欠です。
 
 ### WebLogic トポロジ検証エラーの回避策 {#weblogic-topology-validation}
 
@@ -182,7 +182,7 @@ JEE Service Pack 26 パッチ 136上のAEM Formsを使用したWebLogicで、Con
 
 3. Web コンソールのバンドルを開きます。 デフォルトの URL は `http://[Server]:[Port]/system/console/bundles` です。
 
-4. 「インストール／更新」をクリックします。 ダウンロードしたフラグメント`org.apache.felix.http.servlet-api-1.2.0_fragment_full.jar`を選択します。 **インストール**&#x200B;または&#x200B;**更新**&#x200B;をクリックします。 アプリケーションサーバーが安定するまで待つ
+4. 「インストール／更新」をクリックします。 ダウンロードしたフラグメント`org.apache.felix.http.servlet-api-1.2.0_fragment_full.jar`を選択します。 **インストール**&#x200B;または&#x200B;**更新**&#x200B;をクリックします。 アプリケーションサーバーを安定させるには、お待ちください。
 
 5. アプリケーションサーバーを停止します。
 
@@ -192,18 +192,18 @@ JEE Service Pack 26 パッチ 136上のAEM Formsを使用したWebLogicで、Con
 
 1. インスタンスが更新モードの場合（インスタンスが以前のバージョンから更新された場合）、インストール前にインスタンスを再起動します。 インスタンスの現在の稼動時間が長い場合、アドビは再起動することを推奨します。
 1. インストールする前に、[!DNL Experience Manager] インスタンスのスナップショットまたは新しいバックアップを作成します。
-1. [ソフトウェア配布](https://experienceleague.adobe.com/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases.html?lang=ja)からサービスパックをダウンロードします。 <!-- UPDATE FOR EACH NEW RELEASE -->
-1. パッケージマネージャーを開き、**[!UICONTROL パッケージをアップロード]**&#x200B;を選択して、パッケージをアップロードします。 詳しくは、[パッケージマネージャー](/help/sites-administering/package-manager.md)を参照してください。
+1. [ソフトウェア配布](https://experienceleague.adobe.com/ja/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases)からサービスパックをダウンロードします。 <!-- UPDATE FOR EACH NEW RELEASE -->
+1. パッケージマネージャーを開き、**[!UICONTROL パッケージをアップロード]**&#x200B;を選択して、パッケージをアップロードします。 詳しくは、[&#x200B; パッケージマネージャー](/help/sites-administering/package-manager.md)を参照してください。
 1. パッケージを選択して、**[!UICONTROL インストール]**&#x200B;を選択します。
 
 **自動インストール**
 
-[!DNL ExperienceManager] サービスパックの自動インストールに使用できる方法は 2 つあります。<!--       UPDATE FOR EACH NEW RELEASE -->
+[!DNL ExperienceManager] サービスパックを自動的にインストールするために使用できる方法は2つあります。<!--       UPDATE FOR EACH NEW RELEASE -->
 
 * サーバーがオンラインで使用可能な場合、パッケージを `../crx-quickstart/install` フォルダーに配置します。
 パッケージが自動的にインストールされます。
 
-* [パッケージマネージャーの HTTP API](https://experienceleague.adobe.com/docs/experience-manager-65/administering/contentmanagement/package-manager.html?lang=ja) を使用します。 ネストされたパッケージがインストールされるように、`cmd=install&recursive=true` を使用します。
+* [パッケージマネージャーの HTTP API](https://experienceleague.adobe.com/ja/docs/experience-manager-65/content/sites/administering/contentmanagement/package-manager) を使用します。 ネストされたパッケージがインストールされるように、`cmd=install&recursive=true` を使用します。
 
   >[!NOTE]
   >
@@ -211,10 +211,10 @@ JEE Service Pack 26 パッチ 136上のAEM Formsを使用したWebLogicで、Con
 
   **インストールの検証**
 
-  このリリースでの動作が認定されたプラットフォームについては、[技術要件](/help/sites-deploying/technical-requirements.md)を参照してください。
+  このリリースで動作することが認定されているプラットフォームについては、[技術要件](/help/sites-deploying/technical-requirements.md)を参照してください。
 
   1. 製品情報ページ（`/system/console/productinfo`）の[!UICONTROL インストール済み製品]に、更新されたバージョン文字列 `Adobe Experience Manager (spversion)` が表示されます。<!-- UPDATE FOR EACH NEW RELEASE -->
-  1. すべての OSGi バンドルは、OSGi コンソールで&#x200B;**[!UICONTROL アクティブ]**&#x200B;または&#x200B;**[!UICONTROL フラグメント]**&#x200B;のいずれかになっています（web コンソールを使用：`/system/console/bundles`）。
+  1. すべてのOSGi バンドルは、OSGi コンソールの&#x200B;**[!UICONTROL ACTIVE]**&#x200B;または&#x200B;**[!UICONTROL FRAGMENT]**&#x200B;のいずれかです（Web コンソールを使用：`/system/console/bundles`）。
   1. OSGi バンドル `org.apache.jackrabbit.oak-core` はバージョン 1.22.14 以降です（web コンソールを使用：`/system/console/bundles`）。
 
 +++
@@ -228,7 +228,7 @@ JEE Service Pack 26 パッチ 136上のAEM Formsを使用したWebLogicで、Con
 
 +++
 
-## OSGi 環境の AEM Forms へのサービスパックのダウンロードおよびインストール {#download-and-install-for-osgi-service-pack}
+## OSGi版AEM Formsのサービスパックのダウンロードとインストール {#download-and-install-for-osgi-service-pack}
 
 
 <!--
@@ -237,7 +237,7 @@ JEE Service Pack 26 パッチ 136上のAEM Formsを使用したWebLogicで、Con
 
 +++&#x200B;1. 既存の環境のバックアップ
 
-1. [CRX リポジトリとデータベーススキーマ](https://experienceleague.adobe.com/docs/experience-manager-65/forms/administrator-help/aem-forms-backup-recovery/backing-aem-forms-data.html?lang=ja)をバックアップします。
+1. [Adobe CRX リポジトリとデータベース スキーマ &#x200B;](https://experienceleague.adobe.com/ja/docs/experience-manager-65/content/forms/administrator-help/aem-forms-backup-recovery/backing-aem-forms-data)をバックアップします。
 
 >[!NOTE]
 >
@@ -247,8 +247,8 @@ JEE Service Pack 26 パッチ 136上のAEM Formsを使用したWebLogicで、Con
 
 +++&#x200B;2. 必要なソフトウェアをダウンロードする
 
-* [AEM サービスパック](https://experienceleague.adobe.com/docs/experience-manager-65/release-notes/release-notes.html?lang=ja)
-* [Forms アドオンパッケージ](https://experienceleague.adobe.com/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases.html?lang=ja)
+* [AEM サービスパック](/help/release-notes/release-notes.md)
+* [Forms アドオンパッケージ](https://experienceleague.adobe.com/ja/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases)
 
 +++
 
@@ -259,7 +259,7 @@ JEE Service Pack 26 パッチ 136上のAEM Formsを使用したWebLogicで、Con
 >[!NOTE]
 >
 >
-> 最新バージョンの可用性を保証するには、前のバージョンがインストールされている場合でも、再頒布可能パッケージをインストールします。
+> 最新バージョンの可用性を保証するには、以前のバージョンがインストールされている場合でも、再頒布可能パッケージをインストールします。
 
 +++
 
@@ -267,16 +267,16 @@ JEE Service Pack 26 パッチ 136上のAEM Formsを使用したWebLogicで、Con
 
 1. インスタンスが更新モードの場合（インスタンスが以前のバージョンから更新された場合）、インストール前にインスタンスを再起動します。 インスタンスの現在の稼動時間が長い場合、アドビは再起動することを推奨します。
 1. インストールする前に、[!DNL Experience Manager] インスタンスのスナップショットまたは新しいバックアップを作成します。
-1. [ソフトウェア配布](https://experienceleague.adobe.com/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases.html?lang=ja)からサービスパックをダウンロードします。 <!-- UPDATE FOR EACH NEW RELEASE -->
-1. パッケージマネージャーを開き、**[!UICONTROL パッケージをアップロード]**&#x200B;を選択して、パッケージをアップロードします。 詳しくは、[パッケージマネージャー](/help/sites-administering/package-manager.md)を参照してください。
+1. [ソフトウェア配布](https://experienceleague.adobe.com/ja/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases)からサービスパックをダウンロードします。 <!-- UPDATE FOR EACH NEW RELEASE -->
+1. パッケージマネージャーを開き、**[!UICONTROL パッケージをアップロード]**&#x200B;を選択して、パッケージをアップロードします。 詳しくは、[&#x200B; パッケージマネージャー](https://experienceleague.adobe.com/ja/docs/experience-manager-65/content/sites/administering/contentmanagement/package-manager)を参照してください。
 1. パッケージを選択して、**[!UICONTROL インストール]**&#x200B;を選択します。
 
 **自動インストール**
 
-[!DNL Experience Manager] サービスパックの自動インストールに使用できる方法は 2 つあります。<!--  UPDATE FOR EACH NEW RELEASE -->
+[!DNL Experience Manager] サービスパックを自動的にインストールするために使用できる方法は2つあります。<!--  UPDATE FOR EACH NEW RELEASE -->
 
 * サーバーがオンラインで使用可能な場合、パッケージを `../crx-quickstart/install` フォルダーに配置します。 パッケージが自動的にインストールされます。
-* [パッケージマネージャーの HTTP API](https://experienceleague.adobe.com/docs/experience-manager-65/administering/contentmanagement/package-manager.html?lang=ja) を使用します。 ネストされたパッケージがインストールされるように、`cmd=install&recursive=true` を使用します。
+* [パッケージマネージャーの HTTP API](https://experienceleague.adobe.com/ja/docs/experience-manager-65/content/sites/administering/contentmanagement/package-manager) を使用します。 ネストされたパッケージがインストールされるように、`cmd=install&recursive=true` を使用します。
 
   >[!NOTE]
   >
@@ -284,7 +284,7 @@ JEE Service Pack 26 パッチ 136上のAEM Formsを使用したWebLogicで、Con
 
   **インストールの検証**
 
-  このリリースでの動作が認定されたプラットフォームについては、[技術要件](/help/sites-deploying/technical-requirements.md)を参照してください。
+  このリリースで動作することが認定されているプラットフォームについては、[技術要件](/help/sites-deploying/technical-requirements.md)を参照してください。
 
   1. 製品情報ページ（`/system/console/productinfo`）の[!UICONTROL インストール済み製品]に、更新されたバージョン文字列 `Adobe Experience Manager (spversion)` が表示されます。 <!-- UPDATE FOR EACH NEW RELEASE -->
 
@@ -305,8 +305,8 @@ JEE Service Pack 26 パッチ 136上のAEM Formsを使用したWebLogicで、Con
 
 ## トラブルシューティング
 
-* サービスパックのインストール中に&#x200B;**パッケージマネージャー UI のダイアログ**&#x200B;が終了した場合は、エラーログが安定するまで待ってからデプロイメントにアクセスしてください。 アップデーターバンドルのアンインストールに関連する特定のログが表示されるのを待ってから、インストールが成功したことを確認してください。 この問題は、通常 Safari ブラウザーで発生しますが、どのブラウザーでもときどき発生する場合があります。
+* サービスパックのインストール中に&#x200B;**パッケージマネージャーUI**&#x200B;のダイアログが終了し、デプロイメントにアクセスする場合は、エラーログが安定するまで待ちます。 アップデータバンドルのアンインストールに関連する特定のログを待ってから、インストールが成功したことを確認します。 この問題は、通常 Safari ブラウザーで発生しますが、どのブラウザーでもときどき発生する場合があります。
 
-* インストールが完了したら、アクティビティの監視ログ（error.log）を確認します。 ログにアクティビティが表示されなくなるまで、数分お待ちください。 AEM インスタンスを再起動します。
+* インストールが完了したら、アクティビティの監視ログ（error.log）を確認します。 ログにアクティビティがなくなるまで数分間待ちます。 AEM インスタンスを再起動します。
 
 * AEM Forms 6.5.15.0 以降のサービスパックをインストール後、**サービスを利用できないエラー**&#x200B;が発生した場合は、[サーブレットフラグメントとバンドルをインストール](/help/forms/using/aem-service-pack-installation-solution.md)してエラーを修正します。

@@ -21,22 +21,22 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 1880cdd6fa659c17e8efb3854b9b9441ff22c2b2
+source-git-commit: bd56f95cfef9cca10d142d375dcfe45e974eb7db
 workflow-type: tm+mt
-source-wordcount: '4809'
-ht-degree: 68%
+source-wordcount: '4787'
+ht-degree: 67%
 ---
 # Adobe Experience Manager 6.5 Formsのホットフィックス{#aem-form-hotfix}
 
-この記事では、既知の問題に対処し、システムの安定性を改善して、AEM Forms の全体的なパフォーマンスを向上させるために実装された重要な修正について説明します。
+この記事では、AEM Formsの既知の問題を解決し、システムの安定性を向上させ、パフォーマンスを向上させるために実装された重要な修正について説明します。
 
 この記事は、AEM 6.5 Forms（LTS以外）に適用されます。 AEM 6.5 LTS デプロイメントについては、[Adobe Experience Manager Forms 6.5 LTS ホットフィックス &#x200B;](https://experienceleague.adobe.com/ja/docs/experience-manager-65-lts/content/forms/adobe-experience-manager-forms-65-lts-hotfixes)を参照してください。
 
 >[!NOTE]
 >
-> ホットフィックスは累積的に設計されており、以前のすべての修正が含まれます。 最新のホットフィックスをリリースに適用すると、最新の問題に対処するだけでなく、以前のすべてのバグ修正と機能強化も組み込まれます。
+> 修正プログラムは累積的で、以前のすべての修正が含まれます。 最新のホットフィックスをリリースに適用すると、最新の問題に対処するだけでなく、以前のすべてのバグ修正と機能強化も組み込まれます。
 >
-> このホットフィックスは累積的であるため、以前のサービスパックに適用すると、そのホットフィックスに記載されている問題だけでなく、そのホットフィックスが構築されているサービスパックを含め、リリースされたすべての修正を含むデプロイメントが最新の状態になります。
+> ホットフィックスは累積的です。 これを適用すると、ホットフィックスが組み込まれているサービスパックを含め、リリースされたすべての修正を使用してデプロイメントが更新されます。
 
 ## AEM Forms のホットフィックス {#hotfix-for-aem-forms}
 
@@ -74,7 +74,7 @@ ht-degree: 68%
     <ol>
     <li><code>http://&lt;host&gt;:&lt;port&gt;/lc/system/console/bundles</code>でOSGi コンソールを開きます。</li>
     <li>「<strong> インストール/アップデート </strong>」をクリックします。</li>
-    <li>「<strong> バンドルを開始</strong>」と「<strong> パッケージを更新</strong>」チェックボックスを選択します。</li>
+    <li><strong>開始バンドル </strong>と<strong> パッケージを更新</strong> チェックボックスをSelectします。</li>
     <li>「<strong> ファイルを選択</strong>」をクリックし、ダウンロードしたバンドルをアップロードします。</li>
     <li>ログが解決し、バンドルが<strong> アクティブ </strong>と表示されるまで待ちます。</li>
     </ol>
@@ -388,9 +388,9 @@ ht-degree: 68%
 ホットフィックスをダウンロードしてインストールするには、次の手順を実行します。
 
 1. ソフトウェア配布リンクから[ホットフィックス](#hotfix-for-adaptive-forms)をダウンロードします。
-1. ホットフィックスアーカイブファイルを抽出して、Experience Manager パッケージ（.zip）とバンドル（.jar）ファイルを取得できるようにします。
-1. [パッケージマネージャー](https://experienceleague.adobe.com/docs/experience-manager-65/content/sites/administering/contentmanagement/package-manager.html?lang=ja#accessing)を通じてパッケージ（.zip）をアップロードしてインストールします。
-1. 設定マネージャーのバンドル `https://server:host/system/console/bundles` を開き、バンドル（.jar）をアップロードしてインストールします。 ホットフィックスがインストールされます。
+1. Experience Manager パッケージ（.zip）およびバンドル（.jar）ファイルを取得するには、Hotfix アーカイブファイルを解凍します。
+1. [&#x200B; パッケージマネージャー](https://experienceleague.adobe.com/docs/experience-manager-65/content/sites/administering/contentmanagement/package-manager.html?lang=ja#accessing)を使用して、パッケージ （.zip）をアップロードしてインストールします。
+1. `https://server:host/system/console/bundles`の設定マネージャーバンドルに移動し、バンドル （.jar）をアップロードしてインストールします。 ホットフィックスがインストールされます。
 
 ## JEE パッチのインストール {#download-install-jee-patch}
 
