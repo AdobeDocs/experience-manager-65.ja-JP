@@ -72,7 +72,7 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
 
 +++&#x200B;1. 既存の環境のバックアップ
 
-1. [Adobe CRX リポジトリ、データベーススキーマ、GDS （グローバルドキュメントストレージ） &#x200B;](https://experienceleague.adobe.com/en/docs/experience-manager-65/content/forms/administrator-help/aem-forms-backup-recovery/backing-aem-forms-data)をバックアップします。
+1. [Adobe CRX リポジトリ、データベーススキーマ、GDS （グローバルドキュメントストレージ） &#x200B;](https://experienceleague.adobe.com/ja/docs/experience-manager-65/content/forms/administrator-help/aem-forms-backup-recovery/backing-aem-forms-data)をバックアップします。
 1. &lt;*AEM_forms_root*>/deploy フォルダーをバックアップします。
 
 >[!NOTE]
@@ -140,10 +140,10 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
 
 1. アプリケーションサーバーに応じて、次のいずれかのドキュメントを選択し、*AEM Formsの設定とデプロイ* セクションの手順に従います。
 
-   * [JBoss用AEM フォームのインストールとデプロイ®](https://helpx.adobe.com/content/dam/help/en/experience-manager/6-5/forms/pdf/install-single-server-jboss.pdf)
-   * [WebSphere用AEM Formsのインストールとデプロイ®](https://helpx.adobe.com/content/dam/help/en/experience-manager/6-5/forms/pdf/install-single-server-websphere.pdf)
-   * [AEM Forms for WebLogicのインストールとデプロイ](https://helpx.adobe.com/content/dam/help/en/experience-manager/6-5/forms/pdf/install-single-server-weblogic.pdf)
-   * [JBoss® クラスター用AEM フォームのインストールとデプロイ](https://helpx.adobe.com/content/dam/help/en/experience-manager/6-5/forms/pdf/install-cluster-jboss.pdf)
+   * [JBoss用AEM フォームのインストールとデプロイ®](https://helpx.adobe.com/content/dam/help/ja/experience-manager/6-5/forms/pdf/install-single-server-jboss.pdf)
+   * [WebSphere用AEM Formsのインストールとデプロイ®](https://helpx.adobe.com/content/dam/help/ja/experience-manager/6-5/forms/pdf/install-single-server-websphere.pdf)
+   * [AEM Forms for WebLogicのインストールとデプロイ](https://helpx.adobe.com/content/dam/help/ja/experience-manager/6-5/forms/pdf/install-single-server-weblogic.pdf)
+   * [JBoss® クラスター用AEM フォームのインストールとデプロイ](https://helpx.adobe.com/content/dam/help/ja/experience-manager/6-5/forms/pdf/install-cluster-jboss.pdf)
    * [WebSphere® クラスター用AEM Formsのインストールとデプロイ](https://helpx.adobe.com/content/dam/help/ja/experience-manager/6-5/forms/pdf/install-cluster-websphere.pdf)
    * [WebLogic クラスター用AEM Formsのインストールとデプロイ](https://helpx.adobe.com/content/dam/help/ja/experience-manager/6-5/forms/pdf/install-cluster-weblogic.pdf)
 
@@ -237,7 +237,7 @@ JEE Service Pack 26 パッチ 136上のAEM Formsを使用したWebLogicで、Con
 
 +++&#x200B;1. 既存の環境のバックアップ
 
-1. [Adobe CRX リポジトリとデータベース スキーマ &#x200B;](https://experienceleague.adobe.com/en/docs/experience-manager-65/content/forms/administrator-help/aem-forms-backup-recovery/backing-aem-forms-data)をバックアップします。
+1. [Adobe CRX リポジトリとデータベース スキーマ &#x200B;](https://experienceleague.adobe.com/ja/docs/experience-manager-65/content/forms/administrator-help/aem-forms-backup-recovery/backing-aem-forms-data)をバックアップします。
 
 >[!NOTE]
 >
