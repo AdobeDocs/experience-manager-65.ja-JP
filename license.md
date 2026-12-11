@@ -1,23 +1,15 @@
 ---
 source-git-commit: 518207a0d8a95ef17b0972855a58f124fb215c85
-workflow-type: ht
-source-wordcount: '171'
-ht-degree: 100%
-
+workflow-type: tm+mt
+source-wordcount: '170'
+ht-degree: 0%
 ---
 # MIT ライセンス
 
-© Copyright 2021 Adobe.All rights reserved.
+© Copyright 2021 Adobe. All rights reserved.
 
-Permission is granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the &quot;Software&quot;), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+本ソフトウェアおよび関連する文書ファイル（以下「本ソフトウェア」という）のコピーを入手する者に対して、本ソフトウェアの使用、コピー、変更、結合、公開、配布、サブライセンスおよび/または販売の権利を含む制限なく本ソフトウェアを取り扱い、本ソフトウェアが提供される者に対し、以下の条件に従って本ソフトウェアのコピーを販売することを許可します。
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+上記の著作権表示および本許諾通知は、本ソフトウェアのすべてのコピーまたは実質的な部分に含まれるものとします。
 
-THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+本ソフトウェアは、商品性、特定の目的への適合性、および非侵害の保証を含むがこれに限定されない、いかなる種類の明示的または暗示的な保証を伴わず、「現状のまま」提供されます。 いかなる場合も、本ソフトウェアまたは本ソフトウェアの使用またはその他の取引に起因、または関連して生じる契約、不法行為またはその他の行為にかかわらず、著作者または著作権者は、本ソフトウェアまたは本ソフトウェア内のその他の取引に起因する請求、損害、またはその他の責任について責任を負いません。

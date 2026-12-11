@@ -1,6 +1,6 @@
 ---
 title: JEE 上の AEM Forms でサポートされているプラットフォーム
-description: JEE 上の AEM Forms のインストールに必要な（およびサポートされた）インフラストラクチャコンポーネントのリスト
+description: JEE 上の AEM Forms をインストールするために必要で、かつサポートされているインフラストラクチャコンポーネントのリスト
 content-type: reference
 products: SG_EXPERIENCEMANAGER/6.5/FORMS
 geptopics: SG_AEMFORMS/categories/jee
@@ -45,7 +45,7 @@ ht-degree: 84%
 
 アドビでは、JEE 版 AEM 6.5.23.0 Forms サービスパック 23（6.5.23.0）を含んだ[完全なインストーラー](https://experienceleague.adobe.com/ja/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases)のほか、パッチインストーラーをリリースしました。 完全なインストーラーは新しいプラットフォームをサポートするのに対して、パッチインストーラーはバグ修正のみを含んでいます。
 
-新規インストールを実行する場合や、JEE 環境での AEM 6.5.23.0 Forms の最新ソフトウェアを使用することを計画している場合は、AEM 6.5 18 Forms インストーラー（2023年8月31日（PT）にリリース）または AEM 6.5.12 Forms インストーラー（2019年4月8日（PT）にリリース）ではなく、[&#x200B; JEE 上の AEM 6.5.23.0 Forms の完全なインストーラー](https://experienceleague.adobe.com/ja/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases)（2025年6月6日（PT）にリリース）を使用することをお勧めします。
+新規インストールを実行する場合や、JEE 環境での AEM 6.5.23.0 Forms の最新ソフトウェアを使用することを計画している場合は、AEM 6.5 18 Forms インストーラー（2023年8月31日（PT）にリリース）または AEM 6.5.12 Forms インストーラー（2019年4月8日（PT）にリリース）ではなく、[ JEE 上の AEM 6.5.23.0 Forms の完全なインストーラー](https://experienceleague.adobe.com/ja/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases)（2025年6月6日（PT）にリリース）を使用することをお勧めします。
 
 
 </div>
@@ -69,7 +69,7 @@ JEE サーバー上の AEM Forms は、サポートされているオペレー�
 
 #### 完全なインストーラー
 
-- **完全なインストーラーのアップグレードサポート**：完全なインストーラーは、6 回の AEM サービスパックリリースごとにリリースされます。 例えば、6.5.12.0 および 6.5.18.0 SP リリースでは完全なインストーラーがリリースされました。 AEM Forms では、最新の 2 つの完全なインストーラーからのみ直接アップグレードできます。 例えば、AEM Forms では、最新の 2 つの完全なインストーラー（6.5.18.0 と 6.5.12.0）からのみバージョン 6.5.23.0 への直接アップグレードを簡単に行うことができます。 以前のアップグレードからアップグレードする必要がある場合は、マルチホップアップグレードを使用して、最初にサポートされている完全なインストーラーリリースに移行した後、最新のリリースに移行できます。
+- **完全なインストーラーのアップグレードサポート**：完全なインストーラーは、6 回の AEM サービスパックリリースごとにリリースされます。 例えば、6.5.12.0 および 6.5.18.0 SP リリースでは完全なインストーラーがリリースされました。 AEM Forms では、直近 2 つのフルインストーラーからのみ直接アップグレードできます。 例えば、AEM Forms では、最新の 2 つの完全なインストーラー（6.5.18.0 と 6.5.12.0）からのみバージョン 6.5.23.0 への直接アップグレードを簡単に行うことができます。 以前のアップグレードからアップグレードする必要がある場合は、マルチホップアップグレードを使用して、最初にサポートされている完全なインストーラーリリースに移行した後、最新のリリースに移行できます。
 
 - **廃止**：プラットフォームのサポートは、完全なインストーラーリリースごとに更新されます。 プラットフォームマトリックスで廃止とマークされたソフトウェアは、後続のリリースやソフトウェアのサポートが終了した時点で、サポート対象のプラットフォームから削除される場合があります。
 
@@ -102,7 +102,7 @@ JEE サーバー上の AEM Forms は、サポートされているオペレー�
  </tr>
  <tr>
   <td>R：限定サポート</td>
-  <td>アドビは、特定の前提条件が満たされている場合、この設定に対して全面的なサポートを提供します。 前提条件およびサポートのご依頼については、アドビエンタープライズサポートにお問い合わせください。</td>
+  <td>アドビは、特定の前提条件が満たされている場合、この設定に対して全面的なサポートを提供します。 前提条件およびサポートリクエストについては、アドビエンタープライズサポートにお問い合わせください。</td>
  </tr>
  <tr>
   <td>L：限定的サポート</td>
@@ -133,7 +133,7 @@ JEE サーバー上の AEM Forms は、サポートされているオペレー�
 >
 >新規インストールに関しては、可能な場合は AEM Forms を最新の OSGi スタックでデプロイし、モバイル向けのレスポンシブなアダプティブフォーム、マルチチャンネルのインタラクティブなコミュニケーション、そしてフォームデータモデルを使用したバックエンドのデータ統合などの最新技術を活用することが推奨されます。
 >
->既存のお客様は、AEM Forms を引き続き JEE スタック上でデプロイしていただく必要があります。 そのような場合は、AEM Forms JEE を本文書に記載されている対応インフラストラクチャでデプロイしていただく必要があります。 前回の AEM Forms リリースをサポート対象ではないプラットフォームでご使用で、AEM 6.5 Forms にアップグレードされる場合は、アドビサポートにご連絡ください。サポート対象のプラットフォームへのアップグレードをお手伝いします。
+>アドビは、既存のお客様が引き続き AEM Forms を JEE スタック上でデプロイする必要があることを認識しています。 そのような場合は、AEM Forms JEE を本文書に記載されている対応インフラストラクチャでデプロイしていただく必要があります。 前回の AEM Forms リリースをサポート対象ではないプラットフォームでご使用で、AEM 6.5 Forms にアップグレードされる場合は、アドビサポートにご連絡ください。サポート対象のプラットフォームへのアップグレードをお手伝いします。
 
 ### Java™ 仮想マシン（JVM） {#java-virtual-machines-jvm}
 
@@ -187,7 +187,7 @@ Adobe Experience Manager Forms を使用するには、Java™ 仮想マシン�
 >- Java™ ベンダーが発表するセキュリティ情報を常に確認し、本番環境の安全性とセキュリティを確保すること、および最新の Java™ アップデートをインストールすることをお勧めします。
 >- JEE 上の AEM Forms では、本番環境に対して 64 ビットの JVM のみがサポートされています。
 
-### データベースと CRX の永続性 {#databases-and-crx-persistence}
+### データベースと CRX の永続化 {#databases-and-crx-persistence}
 
 
 <table>
@@ -273,7 +273,7 @@ Adobe Experience Manager Forms を使用するには、Java™ 仮想マシン�
  </tr>
   <tr>
   <td>MySQL</td>
-  <td><p>MySQL Connector/J 5.7（非推奨）</p> </td>
+  <td><p>MySQL コネクタ/J 5.7（非推奨）</p> </td>
   <td><p>JEE のインストールで AEM Forms に付属</p> </td>
  </tr>
  <tr>
@@ -328,14 +328,14 @@ Adobe Experience Manager Forms を使用するには、Java™ 仮想マシン�
  <tr>
   <td><p>JBoss® Enterprise Application Platform （EAP） 7.4.23 <sup>[2] [3] [7]</sup> </p> </td>
   <td><p>A：サポート対象</p> </td>
-  <td><p>対応の EAP バージョンのパッチと累積パッチ</p> </td>
+  <td><p>サポート対象の EAP バージョン向けのパッチおよび累積パッチ</p> </td>
  </tr>
 </tbody>
 </table>
 
 >[!NOTE]
 >
->- AEM Forms サービスパック 6.5.25.0以降では、JBoss® Enterprise Application Platform （EAP） 7.4.23がサポートされています。 この[&#x200B; リンク &#x200B;](https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/featurepack/jboss-eap-7.4.23-1.0.16.zip)を使用すると、ソフトウェア配布ポータルからJBoss® EAP 7.4.23をダウンロードできます。
+>- AEM Forms サービスパック 6.5.25.0以降では、JBoss® Enterprise Application Platform （EAP） 7.4.23がサポートされています。 この[ リンク ](https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/featurepack/jboss-eap-7.4.23-1.0.16.zip)を使用すると、ソフトウェア配布ポータルからJBoss® EAP 7.4.23をダウンロードできます。
 >- IBM® WebSphere® のクラスターは、Network Deployment エディションでのみサポートされます。
 
 ### サーバーオペレーティングシステム {#server-operating-systems}
@@ -369,12 +369,12 @@ Adobe Experience Manager Forms を使用するには、Java™ 仮想マシン�
  <tr>
   <td><p>Red Hat® Enterprise Linux® 8（Kernel 4.x）（64 ビット版）（廃止）</p> </td>
   <td><p>A：サポート対象</p> </td>
-  <td><p>マイナーリリース、累積アップデート、需要なアップデート</p> </td>
+  <td><p>マイナーリリース、累積アップデート、重要なアップデート</p> </td>
  </tr>
  <tr>
   <td><p>Red Hat® Enterprise Linux® 9 （Kernel 5.x）（64 ビット）</p> </td>
   <td><p>A：サポート対象</p> </td>
-  <td><p>マイナーリリース、累積アップデート、需要なアップデート</p> </td>
+  <td><p>マイナーリリース、累積アップデート、重要なアップデート</p> </td>
  </tr>
  <tr>
   <td><p>SUSE® Linux® Enterprise Server 15 SP6（64 ビット版） </p> </td>
@@ -382,7 +382,7 @@ Adobe Experience Manager Forms を使用するには、Java™ 仮想マシン�
   <td><p>サービスパック、累積パッチ、重要なセキュリティアップデート</p> </td>
  </tr>
  <tr>
-  <td>OracleLinux® 7 Update 3（64 ビット）</td>
+  <td>Oracle Linux® 7 Update 3（64 ビット）</td>
   <td>A：サポート対象</td>
   <td>サービスパック、累積パッチ、重要なセキュリティアップデート</td>
  </tr>
@@ -437,12 +437,12 @@ AEM Forms on JEE サーバーの設定でプラットフォームを選択する
 
 1. AEM Forms on JEE では、MySQL を搭載した IBM® WebSphere® をサポートしていません。
 1. AEM Forms on JEE では、SUSE® Linux® Enterprise Server 12 上での JBoss をサポートしていません。 SUSE® Linux® Enterprise Server 12 上では、IBM® WebSphere® のみがサポートされています。
-1. AEM Forms on JEE では、Oracle Java™ SE 以外の JBoss® を使用する JDK をサポートしていません。
-1. AEM Forms on JEE では、IBM® JDK 以外の IBM® WebSphere® を使用する JDK をサポートしていません。
+1. JEE 上の AEM Forms では、JBoss® と組み合わせて使用する JDK は Oracle Java™ SE 以外サポートしていません。
+1. JEE 上の AEM Forms では、IBM® WebSphere® と組み合わせて使用する JDK は IBM® JDK 以外サポートしていません。
 1. CRX リポジトリは、TarMK、MongoDB、およびリレーショナルデータベース（RDBMK）の永続性をサポートします。 アプリケーションサーバーと CRX リポジトリ間に 2 つの異なるデータベースシステムを持つことはできません。 ただし、AEM Forms on JEE 環境では、CRX リポジトリで MongoMK を使用でき、アプリケーションサーバーでサポートしているリレーショナルデータベースを使用できます。
-@@ -432,12 +359,12 @@ AEM を設定するプラットフォームを選択する際には、次の例外事項を考慮してください。
+@@ -432,12 +359,12 @@ AEM F を設定するプラットフォームを選択する際には、次の例外事項を考慮してください
 1. 1.8.0_281 より後の JDK バージョンは、WebLogic サーバーではサポートされていません。 （FORMS-8498）
-1. JDK 11.0.20 では、AEM Forms on JEE インストーラーのインストールをサポートしていません。 AEM Forms on JEE インストーラーのインストールは、JDK 11.0.19 以前のバージョンのみがサポートしています。
+1. JDK 11.0.20 は、JEE 上の AEM Forms　インストーラーのインストールにはサポートされません。 JEE 上の AEM Forms インストーラーのインストールには、JDK 11.0.19 以前のバージョンのみがサポートされます。
 
 1. [!DNL Microsoft® Windows Server 2019] は [!DNL MySQL 5.7] および [!DNL JBoss® EAP 7.1] をサポートしていないので、[!DNL Microsoft® Windows Server 2019] は [!DNL Experience Manager Forms Service Pack 6.5.10.0 and later] の自動インストールをサポートしていません。 （CQDOC-18312）
 
@@ -453,7 +453,7 @@ AEM Forms on JEE サーバーの設定でプラットフォームを選択する
 - AEM Forms on JEE では、対応ソフトウェアの指定されたメジャーおよびマイナーバージョンに加えて、アップデート、パッチ、および修正パックをサポートしています。 ただし、次のメジャーバージョンまたはマイナーバージョンに対するアップデートは、特に記載がない限りサポートされていません。
 - クラスターベースのインストールは、TarMK 永続性をサポートしていません。 サポートされている永続性については、[AEM Forms のインストールでの永続性タイプの選択](/help/forms/using/choosing-persistence-type-for-aem-forms.md)を参照してください。
 - AEM Forms on JEE では、弊社の[サードパーティソフトウェアサポートポリシー](../../forms/using/aem-forms-jee-supported-platforms.md#p-third-party-patch-support-policy-p)に従い、様々なサードパーティソフトウェアをサポートしています。
-@@ -449,274 +376,219 @@さらに、Adobe AEM のソフトウェアを選択する際は、次の点を考慮してください。
+@@ -449,274 +376,219 @@ さらに、Adobe AEM 用にソフトウェアを選択する際は、次の点を考慮してください
 
 ### LDAP サーバー（オプション） {#ldap-servers-optional}
 
@@ -648,7 +648,7 @@ AEM Forms の以下のサブシステムは、[リハビリテーション法 50
 >
 >Adobe Acrobat 2020 （クラシックトラック）は、AEM Formsではサポートされていません。 代わりに、Adobe Acrobat Pro DC （Continuous Track、最新バージョン）を使用してください。
 >
->Acrobat DC 製品ファミリーでは、異なる製品である Acrobat と Reader のそれぞれに、「Classic」と「Continuous」の 2 種類のトラックが用意されています。 2 つのトラックについての詳細や比較については、[https://www.adobe.com/jp/devnet-docs/acrobatetk/tools/AdminGuide/whatsnewdc.html](https://www.adobe.com/jp/devnet-docs/acrobatetk/tools/AdminGuide/whatsnewdc.html) を参照してください。
+>Acrobat DC 製品ファミリーでは、異なる製品である Acrobat と Reader のそれぞれに、「Classic」と「Continuous」の 2 種類のトラックが用意されています。 2 つのトラックについての詳細や比較については、[https://www.adobe.com/devnet-docs/acrobatetk/tools/AdminGuide/whatsnewdc.html](https://www.adobe.com/devnet-docs/acrobatetk/tools/AdminGuide/whatsnewdc.html) を参照してください。
 
 ## JEE 上の AEM Forms でサポートされているクライアント {#supported-clients-for-aem-forms-on-jee}
 
@@ -678,7 +678,7 @@ AEM Forms の以下のサブシステムは、[リハビリテーション法 50
 </table>
 
 
-- インストールのためのディスク空き容量：1.7 GB（ワークベンチのみ）、2.7 GB（ワークベンチ、Designer、およびサンプルアセンブリのフルインストールを単一ドライブで行う場合）、400 MB（一時的インストールディレクトリ）、200 Mb（ユーザー一時ディレクトリ）、および 200 MB（Windows 一時ディレクトリ）。 これらの場所がすべて 1 つのドライブ上にある場合は、インストール時に 1.5 GB の空き容量が必要です。 一時ディレクトリにコピーされるファイルは、インストールが完了すると削除されます。
+- インストールのためのディスク空き容量：ワークベンチのみの場合は 1.7 GB、ワークベンチ、Designer、およびサンプルアセンブリを単一ドライブにフルインストールする場合は 2.7 GB。さらに、一時的インストールディレクトリ用に合計 400 MB（ユーザー一時ディレクトリに 200 MB、および Windows 一時ディレクトリに 200 MB）が必要です。 これらの場所がすべて 1 つのドライブ上にある場合は、インストール時に 1.5 GB の空き容量が必要です。 一時ディレクトリにコピーされるファイルは、インストールが完了すると削除されます。
 
 
 - ワークベンチを実行するためのメモリ：2 GB の RAM
@@ -694,7 +694,7 @@ AEM Forms の以下のサブシステムは、[リハビリテーション法 50
 - Microsoft® Windows® 2016 Server、Microsoft® Windows® 2019 Server、Microsoft® Windows® 10、Windows® 11またはMicrosoft® Windows Terminal Server 2025
 - 1 GHz 以上の高速プロセッサー（PAE、NX、および SSE2 に対応）
 - 1 GB の RAM（32 ビット OS の場合）または 2 GB の RAM（64 ビット OS の場合）
-- Designer をインストールするための管理者権限。
+- Designer をインストールするための管理者権限
 - Microsoft® Visual C++ 2019（VC 14.28 以降）32 ビットランタイム
 
 
@@ -778,7 +778,7 @@ AEM Forms の以下のサブシステムは、[リハビリテーション法 50
 
 >[!NOTE]
 >
->- Forms Portal は iPad の Safari でのみサポートされています。
+>- フォームポータルは iPad の Safari でのみサポートされています。
 
 ### AEM Forms アプリケーション {#aem-forms-workspace-app}
 
@@ -789,7 +789,7 @@ AEM Forms アプリケーションは次のプラットフォームで利用可�
 
 | **プラットフォーム** | **サポートされているデバイス** |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------- |
-| Apple iOS | Apple の iPhone、iPad、iPad Air、iPad mini [iOS 15.1 以降] |
+| Apple iOS | Apple の iPhone、iPad、iPad Air、iPad mini（iOS 15.1 以降） |
 | Google Android™ | Android™ 5.1 以降。 AEM Forms アプリケーションは、7 インチと 10 インチの Samsung Galaxy タブレット、および主要なスマートフォンで動作確認されています。 |
 | Microsoft® Windows | Microsoft の Windows 10 オペレーティングシステムを実行している Microsoft® Surface のデバイス、タブレット、ノートパソコン、およびデスクトップ PC |
 
@@ -800,7 +800,7 @@ AEM Forms アプリケーションは次のプラットフォームで利用可�
 Adobe Document Security Extension for Microsoft® Office の必要システム構成を確認するには、[ここ](https://www.adobe.com/jp/products/livecycle/rightsmanagement/extension/downloads.html)をクリックしてください。
 
 
-### クライアントサポートの例外事項 {#exceptions-to-client-support}
+### クライアントサポートの例外 {#exceptions-to-client-support}
 
 
 AEM Forms on JEE では、対応ソフトウェアの指定されたメジャーおよびマイナーバージョンに加えて、アップデート、パッチ、および修正パックをサポートしています。 ただし、次のメジャーバージョンまたはマイナーバージョンに対するアップデートは、特に記載がない限りサポートされていません。
@@ -809,7 +809,7 @@ AEM Forms on JEE では、対応ソフトウェアの指定されたメジャー
 ## サードパーティパッチサポートポリシー {#third-party-patch-support-policy}
 
 
-JEE 版 AEM Forms のサードパーティソフトウェア要件は、それぞれの製品ドキュメントの「必要システム構成」の節に記載されています。 すべてのドキュメントは、[https://adobe.com/go/learn_aemforms_documentation_65_jp](https://adobe.com/go/learn_aemforms_documentation_65_jp) からアクセスすることができます。
+JEE 上の AEM Forms のサードパーティソフトウェア要件は、それぞれの製品ドキュメントの「必要システム構成」セクションに記載されています。 すべてのドキュメントは、[https://adobe.com/go/learn_aemforms_documentation_65_jp](https://adobe.com/go/learn_aemforms_documentation_65_jp) からアクセスすることができます。
 
 
 JEE 上の AEM Forms のサードパーティ参照プラットフォームは、JEE 上の AEM Forms の開発とリリースの時点において最新だったサードパーティ製インフラストラクチャの特定のパッチレベルを、そのバージョンの JEE 上の AEM Forms でサポートしているインフラストラクチャの最小のパッチまたはサービスパックのレベルから記載しています。
@@ -818,18 +818,18 @@ JEE 上の AEM Forms のサードパーティ参照プラットフォームは�
 アドビでは、サードパーティベンダーがリリース時に JEE 上の AEM Forms がサポートするバージョンとの後方互換性を保証していると仮定して、サードパーティベンダーの緊急および推奨パッチをサポートします。 JEE 上の AEM Forms ドキュメントに記載の最小パッチレベル後にリリースされたパッチのみが、アドビのサポート対象です。
 
 
-場合によっては、主要な機能を変更しそのために完全な後方互換性をサポートしなくなったサードパーティアップデートはサポートされません。 サポートされているアップデートの詳細については、[サポートされているパッチ定義](https://helpx.adobe.com/jp/aem-forms/aem-forms-third-party-software-patch.html)で特定のベンダー製品とアドビがサポートするパッチタイプを参照してください。
+場合によっては、主要な機能を変更し、その結果として完全な後方互換性が維持されなくなったサードパーティのアップデートは、アドビによってサポートされない場合があります。 サポートされているアップデートの詳細については、[サポートされているパッチ定義](https://helpx.adobe.com/jp/aem-forms/aem-forms-third-party-software-patch.html)で特定のベンダー製品とアドビがサポートするパッチタイプを参照してください。
 
 
-アドビの管理の及ばない状況においては、後方互換性を主張しているサードパーティ製パッチによって、アドビ製品またはお客様の環境に悪い影響を及ぼす可能性があります。 このような場合、お客様がサードパーティからの緊急パッチを重要なシステムに適用する前に、その影響を評価することが推奨されます。 アドビはサードパーティと共に妥当なビジネス努力を払って、通常のアドビサポートプログラムを通してあるいはサードパーティがパッチの問題を修正することによって、そのような問題を解決します。 このことは、アドビによってサポートされる新たにリリースされたサードパーティパッチが、ベンダーによってマニュアルに記載されているように、または JEE 上の AEM Forms と機能することを保証するものではありません。
+アドビの管理の及ばない状況においては、後方互換性を主張しているサードパーティ製パッチによって、アドビ製品またはお客様の環境に悪い影響を及ぼす可能性があります。 このような場合、お客様がサードパーティからの緊急パッチを重要なシステムに適用する前に、その影響を評価することが推奨されます。 アドビはサードパーティと共に妥当なビジネス努力を払って、通常のアドビサポートプログラムを通してあるいはサードパーティがパッチの問題を修正することによって、そのような問題を解決します。 このことは、アドビによってサポートされる新たにリリースされたサードパーティパッチが、ベンダーのドキュメントどおりに、または JEE 上の AEM Forms と正しく機能することを保証するものではありません。
 
 
-アドビは、任意の時点で、JEE 上の AEM Forms リリースおよびそれらのサポートされているパッチ定義によってサポートされているサードパーティリファレンスプラットフォームを変更する権利を留保します。
+アドビは、任意の時点で、JEE 上の AEM Forms リリースでサポートされるサードパーティリファレンスプラットフォームおよびそれらに対してサポートされるパッチ定義を変更する権利を留保します。
 
 
 サードパーティパッチの追加情報は、アドビのエンタープライズサポートサイトで、ご使用の製品に関するナレッジベース記事を検索することでも確認できます。
 
-サポートされている形式またはプラットフォームバージョンに関連する質問については、[AEM Forms サポート &#x200B;](https://business.adobe.com/in/support/main.html)にお問い合わせください
+サポートされている形式またはプラットフォームバージョンに関連する質問については、[AEM Forms サポート ](https://business.adobe.com/in/support/main.html)にお問い合わせください
 
 <!--
 
@@ -840,7 +840,7 @@ The following platforms are marked as deprecated with AEM Forms 6.5.18.0 release
 The following platforms are marked as deprecated with AEM Forms 6.5.13.0 release on June 2, 2022:
 - Microsoft&reg; SharePoint 2016
 The following platforms are marked as deprecated with AEM Forms 6.5.10.0 release on September 7, 2021:
-- Adobe Acrobat 2017 - [Core support for Adobe Acrobat 2017 ends on June 6, 2022](https://helpx.adobe.com/jp/support/programs/eol-matrix.html).
+- Adobe Acrobat 2017 - [Core support for Adobe Acrobat 2017 ends on June 6, 2022](https://helpx.adobe.com/support/programs/eol-matrix.html).
 - Red Hat&reg; Enterprise Linux&reg; 7 (Kernel 3.x) (64-bit)
 - Microsoft&reg; Windows Server 2016 (64-bit)
 - Microsoft&reg; Office 2016
@@ -911,7 +911,7 @@ The following platforms are marked as deprecated with AEM Forms 6.5.10.0 release
  - **Added support**: [!DNL Adobe Experience Manager Forms] on JEE has added support for the following platform:
     - Oracle Java&trade; SE 11 (64 bit) SDK for application server JBoss&reg; EAP 7.4.
  - **Deprecated support**: [!DNL Adobe Experience Manager Forms] on JEE has deprecated the following platforms:
-   - Adobe Acrobat 2017 - [Core support for Adobe Acrobat 2017 ends on June 6, 2022](https://helpx.adobe.com/jp/support/programs/eol-matrix.html).
+   - Adobe Acrobat 2017 - [Core support for Adobe Acrobat 2017 ends on June 6, 2022](https://helpx.adobe.com/support/programs/eol-matrix.html).
    - Red Hat&reg; Enterprise Linux&reg; 7 (Kernel 3.x) (64-bit)
    - Microsoft&reg; Windows Server 2016 (64-bit)
    - Microsoft&reg; Office 2016
