@@ -23,10 +23,10 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 1880cdd6fa659c17e8efb3854b9b9441ff22c2b2
+source-git-commit: 095cb8e03dc9de007ce81380c8688150d4ec94cb
 workflow-type: tm+mt
-source-wordcount: '593'
-ht-degree: 91%
+source-wordcount: '594'
+ht-degree: 69%
 ---
 # AEM Forms JEE パッチインストーラー {#aem-forms-jee-patch-installer}
 
@@ -63,7 +63,7 @@ AEM 6.5 Forms JEE パッチインストーラーには、このパッチのリ�
    これにより、インストール手順を示すインストールウィザードが起動します。
 
 1. 最初のパネルで&#x200B;**[!UICONTROL 次へ]**&#x200B;をクリックします。
-1. **インストールフォルダーを選択**&#x200B;画面で、表示されるデフォルトの場所が既存のインストール場所であることを確認するか、または&#x200B;**[!UICONTROL 参照]**&#x200B;をクリックして AEM Forms がインストールされている別のフォルダーを選択してから、**[!UICONTROL 次へ]**&#x200B;をクリックします。
+1. **インストールフォルダー**&#x200B;画面で、表示されるデフォルトの場所が既存のインストールに適していることを確認するか、**[!UICONTROL 参照]**&#x200B;をクリックして、AEM Formsがインストールされている代替フォルダーを選択し、**[!UICONTROL 次へ]**&#x200B;をクリックします。
 1. Quick Fix パッチの概要の情報を読み、「**[!UICONTROL 次へ]**」をクリックします。
 1. プリインストールの概要情報を読み、**[!UICONTROL インストール]**&#x200B;をクリックします。
 1. インストールが完了したら、「**[!UICONTROL 次へ]**」をクリックして、インストールされたファイルに対して Quick Fix アップデートを適用します。
@@ -80,9 +80,9 @@ AEM 6.5 Forms JEE パッチインストーラーには、このパッチのリ�
 
 1. **[UNIX ベースの場合のみ]：**
 
-   * 「**Configuration Manager を起動**」チェックボックスは、デフォルトで選択されています。 **[!UICONTROL 完了]**&#x200B;をクリックして Configuration Manager をすぐに実行するか、**Configuration Manager** を後で実行するには、**Configuration Manager を起動**&#x200B;オプションの選択を解除してから、**[!UICONTROL 完了]**&#x200B;をクリックします。 `[AEM_forms_root]/configurationManager/bin` ディレクトリ内の適切なスクリプトを使用して、後で **Configuration Manager** を起動することができます。
+   * システムは、デフォルトで「**設定マネージャーを開始**」チェックボックスを選択します。 **[!UICONTROL 完了]**&#x200B;をクリックして Configuration Manager をすぐに実行するか、**Configuration Manager** を後で実行するには、**Configuration Manager を起動**&#x200B;オプションの選択を解除してから、**[!UICONTROL 完了]**&#x200B;をクリックします。 `[AEM_forms_root]/configurationManager/bin` ディレクトリ内の適切なスクリプトを使用して、後で **Configuration Manager** を起動することができます。
 
-1. アプリケーションサーバーに応じて、以下のいずれかのドキュメントを選択し、*AEM Forms の設定とデプロイ*&#x200B;節の指示に従ってください。
+1. アプリケーションサーバーに応じて、次のいずれかのドキュメントを選択し、*AEM Formsの設定とデプロイ* セクションの手順に従います。
 
    * [JBoss用AEM フォームのインストールとデプロイ®](https://www.adobe.com/go/learn_aemforms_installJBoss_65_jp)
    * [WebSphere用AEM Formsのインストールとデプロイ®](https://www.adobe.com/go/learn_aemforms_installWebSphere_65_jp)
@@ -93,7 +93,7 @@ AEM 6.5 Forms JEE パッチインストーラーには、このパッチのリ�
 
 ### SAML の設定 {#saml-configurations}
 
-SAML 認証を設定済みで、大きな IDP メタデータに関する問題が発生した場合は、パッチをインストールした後に次の手順を実行します。
+SAML認証が設定されており、大規模なIDP メタデータに関する問題が発生している場合は、パッチをインストールした後に次の手順を実行します。
 
 1. アプリケーションサーバーで次のシステムプロパティを設定します。\
    `um.saml.enable.large.xml=true`
@@ -102,7 +102,7 @@ SAML 認証を設定済みで、大きな IDP メタデータに関する問題�
 
 >[!NOTE]
 >
-> 「Ctrl + C」コマンドを使用して SDK を再起動することをお勧めします。 Java プロセスの停止など、別の方法を使用して AEM SDK を再起動すると、AEM 開発環境で不整合が生じる場合があります。
+> SDKを停止するには、「Ctrl + C」キーボードショートカットを使用することをお勧めします。 Java プロセスを停止するなどの別の方法を使用してAEM SDKを再起動すると、AEM開発環境で不整合が発生します。
 
 ## 影響を受けるモジュール {#impacted-modules}
 
