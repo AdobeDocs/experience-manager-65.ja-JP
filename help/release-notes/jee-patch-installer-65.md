@@ -32,7 +32,7 @@ ht-degree: 69%
 
 >[!NOTE]
 >
->詳細情報またはパッチの入手については、[サポートにお問い合わせ](https://experienceleague.adobe.com/?support-solution=General&lang=ja&support-tab=home#support)ください。
+>詳細情報またはパッチの入手については、[サポートにお問い合わせ](https://experienceleague.adobe.com/ja?support-solution=General&lang=ja&support-tab=home#support)ください。
 
 ## パッチインストーラーについて {#about-the-patch-installer}
 
@@ -110,4 +110,4 @@ SAML認証が設定されており、大規模なIDP メタデータに関する
 * Document Security
 * Foundation JEE
 
-[サポートへのお問い合わせ](https://experienceleague.adobe.com/?support-solution=General&lang=ja&support-tab=home#support)
+[サポートへのお問い合わせ](https://experienceleague.adobe.com/ja?support-solution=General&lang=ja&support-tab=home#support)
