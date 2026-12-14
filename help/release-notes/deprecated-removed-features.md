@@ -21,10 +21,10 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: efd3c8e390cdbb5b5cc526906f7a2d756a978c21
+source-git-commit: c4ebc0b7aff095df852f918b1323a66412b19eb1
 workflow-type: tm+mt
-source-wordcount: '1909'
-ht-degree: 92%
+source-wordcount: '1902'
+ht-degree: 89%
 ---
 # 廃止される機能および削除された機能 {#deprecated-and-removed-features}
 
@@ -33,20 +33,20 @@ Search&Promote is end-of-life September 1, 2022 | Assets | If a user does not ha
 |Adobe Search & Promote|The integration with Adobe Search & Promote is deprecated. Adobe does not plan to make further enhancements to the Search & Promote integration. Adobe Search & Promote integration remains fully supported while being deprecated.|||
 -->
 
-アドビでは、製品の機能を絶えず評価して、常に下位互換性を慎重に考慮しながら、古い機能を作成し直したり、より近代的な機能に置き換えて、お客様にとっての全体的な価値を向上させています。
+Adobeでは、以前のバージョンとの互換性を考慮しながら、古い機能を最新の代替機能に更新または置き換えて、お客様の価値を向上させる製品の機能を評価します。
 
 近い将来行われる Adobe Experience Manager（AEM）機能の削除や置換を通知するため、次のルールが適用されます。
 
 1. 廃止の発表がまず行われます。 廃止中は、機能はまだ使用可能ですが、それ以上の機能強化は行われません。
-1. 廃止された機能の削除は、早ければ、次のメジャーリリースで行われます。 実際の削除予定日は後日通知されます。
+1. 廃止された機能の削除は、早ければ、次のメジャーリリースで行われます。 実際の削除予定日は後日お知らせします。
 
 このプロセスにより、機能が実際に削除されるまでに、廃止される機能の新しいバージョンまたは後継機能にお客様が実装を合わせるためのリリースサイクルが少なくとも 1 回あります。
 
 ## 廃止される機能 {#deprecated-features}
 
-この節では、AEM 6.5で非推奨（廃止予定）とマークされた機能の一覧を示します。 一般的に、今後のリリースで削除が予定されている機能は、まず非推奨（廃止予定）に設定され、別のオプションが用意されています。
+この節では、AEM 6.5で非推奨（廃止予定）とマークされた機能の一覧を示します。 今後のリリースで削除する予定の機能は、まず非推奨（廃止予定）に設定され、別のオプションが用意されています。
 
-現在のデプロイメントでその機能を利用しているかどうかを確認し、提示される代替手段を使用するように実装を変更するための計画を立てることをお勧めします。
+お客様は、現在のデプロイメントで機能を使用しているかどうかを確認することをお勧めします。 提供された代替案を使用するために、実装を変更する計画を立てる必要があります。
 
 | 領域 | 機能 | 代替手段 | バージョン（SP） |
 |---|---|---|---|
