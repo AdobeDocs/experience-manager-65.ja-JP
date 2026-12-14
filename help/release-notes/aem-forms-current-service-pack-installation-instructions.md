@@ -1,6 +1,6 @@
 ---
-title: AEM Forms の AEM Forms パッチのインストール手順
-description: OSGi および JEE 環境に対する AEM Forms サービスパックのインストール手順
+title: AEM Forms Patchのインストール手順
+description: AEM Forms サービスパック OSGiおよびJEE環境のインストール手順。
 solution: Experience Manager
 feature: Release Information
 role: User,Admin,Developer
@@ -21,17 +21,18 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 7d781d6f338b6f06230cf712b84080b92f600875
+source-git-commit: 24e0a5b3ec2d9d63a10e8e155788c1c8dfd6b9d4
 workflow-type: tm+mt
-source-wordcount: '2296'
-ht-degree: 58%
+source-wordcount: '2291'
+ht-degree: 57%
 ---
-# AEM 6.5 Forms サービスパックのインストール手順 {#aem-form-patch-installation-instructions}
+# AEM Forms パッチのインストール手順 {#aem-forms-patch-installation-instructions}
+
 
 ## リリース情報
 
 | 製品 | Adobe Experience Manager 6.5 Forms |
-|---|---|
+| --- | --- |
 | バージョン | 6.5.25.0 |
 | タイプ | サービスパックのリリース |
 | 日付 | 2026年6月10日（PT） |
@@ -126,7 +127,7 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
 1. サービスパックの概要情報を読み、**[!UICONTROL 次へ]**&#x200B;をクリックします。
 1. プリインストールの概要情報を読み、**[!UICONTROL インストール]**&#x200B;をクリックします。
 1. インストールが完了したら、「**[!UICONTROL 次へ]**」をクリックして、インストールされたファイルに対して Quick Fix アップデートを適用します。
-1. **[Windowsのみ]:**&#x200B;次のいずれかの手順を実行します。
+1. **Windowsのみ：**&#x200B;次のいずれかの手順を実行します。
 
    * **Configuration Manager を起動**&#x200B;オプションの選択を解除し、**[!UICONTROL 完了]**&#x200B;をクリックします。 `[aem-forms root]\configurationManager\bin` にある **ConfigurationManager.bat** ファイルを使用して **Configuration Manager** を実行します。
 
@@ -136,7 +137,7 @@ From AEM Service Pack 6.5.19.0 and onwards, XMLFM (XML output) will be available
      >
      >* **ConfigurationManager.bat** ファイルの更新または置き換えを行うと、.lax ファイルを手動で更新する必要がなくなります。
 
-1. **[Unix ベースの場合のみ]:** システムは、デフォルトで「**設定マネージャーを開始**」チェックボックスを選択します。 **[!UICONTROL 完了]**&#x200B;をクリックして Configuration Manager をすぐに実行するか、**Configuration Manager** を後で実行するには、**Configuration Manager を起動**&#x200B;オプションの選択を解除してから、**[!UICONTROL 完了]**&#x200B;をクリックします。 `[AEM_forms_root]/configurationManager/bin` ディレクトリ内の適切なスクリプトを使用して、後で **Configuration Manager** を起動することができます。
+1. **Unix ベースの場合のみ：** システムは、デフォルトで「**Configuration Managerを開始**」チェックボックスを選択します。 **[!UICONTROL 完了]**&#x200B;をクリックして Configuration Manager をすぐに実行するか、**Configuration Manager** を後で実行するには、**Configuration Manager を起動**&#x200B;オプションの選択を解除してから、**[!UICONTROL 完了]**&#x200B;をクリックします。 `[AEM_forms_root]/configurationManager/bin` ディレクトリ内の適切なスクリプトを使用して、後で **Configuration Manager** を起動することができます。
 
 1. アプリケーションサーバーに応じて、次のいずれかのドキュメントを選択し、*AEM Formsの設定とデプロイ* セクションの手順に従います。
 
